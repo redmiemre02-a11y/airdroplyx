@@ -26490,42 +26490,6 @@ export const airdrops: Airdrop[] = [
     ]
   },
   {
-    "id": "immutable-x",
-    "name": "Immutable",
-    "description": "Premier gaming Layer 2 ecosystem on Ethereum powered by StarkEx and Immutable zkEVM with zero gas fees for peer-to-peer trades.",
-    "category": "Layer 2",
-    "status": "active",
-    "reward": "$IMX Staking Yields & Main Quest Gem Season",
-    "funding": "$280M+",
-    "investors": "Temasek, Tencent, Paradigm, Coinbase Ventures, Bitkraft",
-    "stage": "Mainnet Live",
-    "difficulty": "Easy",
-    "estimatedTime": "10 mins",
-    "featured": true,
-    "logo": "/images/airdrops/immutable-x.svg",
-    "steps": [
-      "Create an <strong>Immutable Passport</strong> smart contract wallet using Google or email.",
-      "Bridge assets onto Immutable zkEVM or StarkEx via the official Immutable Bridge.",
-      "Play top Web3 games (Gods Unchained, Guild of Guardians, Illuvium, MetalCore).",
-      "Earn Immutable Gems in The Main Quest and stake native $IMX tokens to receive weekly protocol fee rewards."
-    ],
-    "overview": "Immutable is the leading Layer 2 scaling platform built specifically for Web3 gaming on Ethereum. Combining StarkEx validity rollups with Polygon-powered Immutable zkEVM, Immutable provides instant trade confirmations, massive scalability of 9,000+ TPS, zero gas fees for peer-to-peer NFT trades, and enterprise-grade security inherited directly from Ethereum Mainnet.",
-    "strategy": "Maintain an active Immutable Passport, play ecosystem games to earn Gems, and stake IMX tokens in the protocol staking dashboard for weekly reward distributions.",
-    "tokenomics": "$IMX is the native utility token used to pay 20% of protocol transaction fees, stake for network rewards, and participate in community DAO governance votes.",
-    "sybilSafety": "Immutable Passport biometric authentication and continuous on-chain gaming achievements verify genuine human players.",
-    "faqs": [
-      {
-        "question": "What is Immutable Passport?",
-        "answer": "Immutable Passport is a non-custodial smart wallet that allows mainstream gamers to sign in with social logins and play without seed phrases or gas fees."
-      }
-    ],
-    "requirements": [
-      "Immutable Passport / EVM Wallet",
-      "ETH or IMX",
-      "Web browser"
-    ]
-  },
-  {
     "id": "xai-network",
     "name": "Xai Network",
     "description": "Arbitrum-native Layer 3 gaming blockchain developed by Offchain Labs and Expopulus, featuring Sentry node consensus.",
