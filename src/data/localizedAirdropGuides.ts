@@ -34905,6 +34905,2408 @@ export const localizedAirdropGuides: LocalizedAirdropGuide[] = [
     ],
     ctaText: 'Uruchom Seed App',
     englishVersionLabel: 'Wersja angielska'
+  },
+  // ================= TAPSWAP (16 LANGUAGES) =================,
+  {
+    "id": "tapswap",
+    "slug": "tr",
+    "lang": "tr",
+    "flag": "🇹🇷",
+    "homeLabel": "Ana Sayfa",
+    "hubLabel": "Telegram Airdropları",
+    "hubHref": "/tr/telegram-airdroplari/",
+    "title": "TapSwap Airdrop Rehberi (2026): $TAPS Token, Tappy Town & Sinema Kodları | Airdroplyx",
+    "description": "70 milyondan fazla kullanıcılı Telegram mini uygulaması TapSwap ile $TAPS token kazanma, Tappy Town geliştirme ve günlük sinema kodları Türkçe rehberi.",
+    "h1": "TapSwap ($TAPS) Telegram Airdrop ve Tappy Town Rehberi",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "$TAPS Token Dağıtımı",
+    "costLabel": "Ücretsiz ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "Günde 5 Dk",
+    "overviewHeading": "TapSwap Nedir?",
+    "overview": "TapSwap, 70 milyonu aşkın kayıtlı oyuncusuyla Telegram üzerindeki en büyük Web3 oyun ve mini-uygulama ekosistemlerinden biridir. Basit dokun-kazan mekaniğinden \"Tappy Town\" şehir kurma simülatörüne dönüşen platform, TON blokzinciri üzerinde $TAPS token lansmanına hazırlanmaktadır.",
+    "tokenomicsHeading": "$TAPS Tokenomisi ve Dağıtım",
+    "tokenomics": "$TAPS sabit arzının büyük bölümü erken dönem topluluk airdrop dağıtımına ayrılmıştır. Tahsisatlar toplam puan, Tappy Town bina seviyeleri, sinema görev serileri ve Tonkeeper cüzdan doğrulamasına göre ağırlıklandırılır.",
+    "stepsHeading": "Adım Adım Katılım Rehberi",
+    "steps": [
+      "Resmi TapSwap Telegram Mini Uygulamasını (t.me/tapswap) başlatın.",
+      "Boost bölümünden Multitap ve Energy Limit yükseltmelerini açarak dokunma verimini artırın.",
+      "Task sekmesindeki günlük TapSwap Cinema videolarını izleyip gizli kodları girin.",
+      "Town sekmesinde TapFlix ve Energy merkezleri gibi Tappy Town binalarını yükseltin.",
+      "Wallet sekmesinden non-custodial TON cüzdanınızı (Tonkeeper veya MyTonWallet) bağlayın."
+    ],
+    "strategyHeading": "$TAPS Kazancını Maksimize Etme Stratejisi",
+    "strategy": "Rastgele dokunmak yerine günlük sinema kodlarıyla tek seferde 200.000–400.000 puan toplayın ve bu bakiyeyi saatlik pasif gelir sağlayan Tappy Town binalarını yükseltmek için kullanın.",
+    "sybilHeading": "Güvenlik ve Anti-Sybil Koruması",
+    "sybilSafety": "TapSwap sunucu taraflı tıklama ritmi analizi ve anti-bot doğrulaması uygular. Oto-tıklayıcı kullanmayın, günlük video kodlarını manuel girin ve Tonkeeper cüzdanınızı bağlayın.",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "TapSwap sinema kodları ne işe yarar?",
+        "a": "Günlük eğitim videolarındaki gizli kodlar her görevde yüz binlerce bonus puan kazandırır."
+      },
+      {
+        "q": "Tappy Town neden önemli?",
+        "a": "Bina seviyeleri saatlik pasif üretimi ve $TAPS airdrop çarpanınızı doğrudan artırır."
+      },
+      {
+        "q": "Hangi cüzdanı bağlamalıyım?",
+        "a": "TON ağı için Tonkeeper veya MyTonWallet kullanabilirsiniz."
+      }
+    ],
+    "ctaText": "TapSwap'i Başlat",
+    "englishVersionLabel": "İngilizce Sürüm"
+  },
+  {
+    "id": "tapswap",
+    "slug": "ru",
+    "lang": "ru",
+    "flag": "🇷🇺",
+    "homeLabel": "Главная",
+    "hubLabel": "Telegram Аирдропы",
+    "hubHref": "/ru/telegram-airdrops/",
+    "title": "Гайд по аирдропу TapSwap (2026): токен $TAPS, Tappy Town и коды | Airdroplyx",
+    "description": "Как фармить токены $TAPS в TapSwap: прокачка Tappy Town, ежедневные кинокоды и подключение кошелька TON.",
+    "h1": "Аирдроп TapSwap ($TAPS): гайд по Tappy Town и заданиям",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Распределение токенов $TAPS",
+    "costLabel": "Бесплатно ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 мин/день",
+    "overviewHeading": "Что такое TapSwap?",
+    "overview": "TapSwap — одно из крупнейших мини-приложений в Telegram с аудиторией более 70 млн пользователей. Проект вырос из кликера в полноценный симулятор города Tappy Town и готовит запуск токена $TAPS в сети TON.",
+    "tokenomicsHeading": "Токеномика $TAPS",
+    "tokenomics": "Значительная часть фиксированной эмиссии $TAPS зарезервирована для раннего сообщества. Аллокация учитывает баланс монет, уровни зданий Tappy Town, серии видеозаданий и привязку TON-кошелька.",
+    "stepsHeading": "Пошаговая инструкция",
+    "steps": [
+      "Откройте официальное мини-приложение TapSwap в Telegram (t.me/tapswap).",
+      "Улучшите Multitap и Energy Limit в разделе Boost и используйте бесплатные бустеры.",
+      "Смотрите ежедневные видео во вкладке Task и вводите секретные коды Cinema.",
+      "Стройте и улучшайте здания в Tappy Town для пассивного дохода.",
+      "Подключите некастодиальный кошелёк Tonkeeper или MyTonWallet во вкладке Wallet."
+    ],
+    "strategyHeading": "Стратегия максимизации $TAPS",
+    "strategy": "Не тратьте время только на клики: забирайте по 200 000–400 000 монет за каждый видеокод и инвестируйте их в ключевые здания Tappy Town.",
+    "sybilHeading": "Безопасность и анти-сибил защита",
+    "sybilSafety": "Сервер отслеживает ритм нажатий и отсеивает автокликеры. Играйте вручную, проходите видеозадания и привяжите живой кошелёк Tonkeeper.",
+    "faqHeading": "Частые вопросы",
+    "faqs": [
+      {
+        "q": "Зачем нужны коды TapSwap Cinema?",
+        "a": "Секретные коды из ежедневных видео приносят сотни тысяч бонусных монет."
+      },
+      {
+        "q": "Важен ли Tappy Town для дропа?",
+        "a": "Да, уровень построек напрямую влияет на итоговый мультипликатор $TAPS."
+      },
+      {
+        "q": "Какой кошелёк подключить?",
+        "a": "Tonkeeper или MyTonWallet в сети TON."
+      }
+    ],
+    "ctaText": "Запустить TapSwap",
+    "englishVersionLabel": "Английская версия"
+  },
+  {
+    "id": "tapswap",
+    "slug": "id",
+    "lang": "id",
+    "flag": "🇮🇩",
+    "homeLabel": "Beranda",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/id/airdrop-telegram/",
+    "title": "Panduan Airdrop TapSwap (2026): Token $TAPS & Tappy Town | Airdroplyx",
+    "description": "Cara mendapatkan airdrop $TAPS di mini-app Telegram TapSwap lewat Tappy Town, kode sinema harian, dan koneksi Tonkeeper.",
+    "h1": "Panduan Airdrop Telegram TapSwap ($TAPS) & Tappy Town",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Distribusi Token $TAPS",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Mnt/Hari",
+    "overviewHeading": "Apa Itu TapSwap?",
+    "overview": "TapSwap adalah salah satu mini-app Telegram terbesar di dunia dengan lebih dari 70 juta pengguna. Kini berkembang menjadi simulator kota Tappy Town, TapSwap bersiap meluncurkan token $TAPS di jaringan TON.",
+    "tokenomicsHeading": "Tokenomics $TAPS",
+    "tokenomics": "Porsi besar pasokan tetap $TAPS dialokasikan untuk airdrop komunitas awal berdasarkan total koin, level bangunan Tappy Town, streak misi video, dan verifikasi dompet TON.",
+    "stepsHeading": "Langkah Partisipasi",
+    "steps": [
+      "Buka bot resmi TapSwap di Telegram (t.me/tapswap).",
+      "Tingkatkan Multitap dan Energy Limit di menu Boost serta pakai booster harian.",
+      "Buka tab Task, tonton video TapSwap Cinema harian, lalu masukkan kode rahasianya.",
+      "Bangun dan upgrade infrastruktur di tab Town (Tappy Town) untuk hasil pasif per jam.",
+      "Hubungkan dompet non-kustodial Tonkeeper atau MyTonWallet di tab Wallet."
+    ],
+    "strategyHeading": "Strategi Maksimalkan $TAPS",
+    "strategy": "Fokus pada kode video harian untuk memperoleh 200.000–400.000 koin instan, lalu gunakan koin tersebut untuk menaikkan level bangunan Tappy Town.",
+    "sybilHeading": "Keamanan & Anti-Sybil",
+    "sybilSafety": "TapSwap memvalidasi ritme ketukan di sisi server untuk memblokir auto-clicker. Hindari bot otomatis dan pastikan dompet Tonkeeper aktif terhubung.",
+    "faqHeading": "Pertanyaan Umum",
+    "faqs": [
+      {
+        "q": "Apa fungsi kode TapSwap Cinema?",
+        "a": "Memberikan ratusan ribu koin bonus setiap hari dari video edukasi resmi."
+      },
+      {
+        "q": "Apakah Tappy Town memengaruhi airdrop?",
+        "a": "Ya, level bangunan di Tappy Town menjadi faktor penting alokasi $TAPS."
+      },
+      {
+        "q": "Dompet apa yang didukung?",
+        "a": "Tonkeeper atau MyTonWallet di jaringan TON."
+      }
+    ],
+    "ctaText": "Buka TapSwap",
+    "englishVersionLabel": "Versi Inggris"
+  },
+  {
+    "id": "tapswap",
+    "slug": "vi",
+    "lang": "vi",
+    "flag": "🇻🇳",
+    "homeLabel": "Trang chủ",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/vi/airdrop-telegram/",
+    "title": "Hướng dẫn Airdrop TapSwap (2026): Token $TAPS & Tappy Town | Airdroplyx",
+    "description": "Cách săn airdrop $TAPS trên Telegram Mini-App TapSwap với hơn 70 triệu người dùng: nâng cấp Tappy Town và nhập mã Cinema hàng ngày.",
+    "h1": "Hướng dẫn Airdrop Telegram TapSwap ($TAPS) & Tappy Town",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Phân bổ Token $TAPS",
+    "costLabel": "Miễn phí ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Phút/Ngày",
+    "overviewHeading": "TapSwap là gì?",
+    "overview": "TapSwap là một trong những mini-app Telegram lớn nhất thế giới với hơn 70 triệu người chơi. Dự án đã phát triển thành game xây dựng thành phố Tappy Town và xác nhận ra mắt token $TAPS trên mạng TON.",
+    "tokenomicsHeading": "Tokenomics $TAPS",
+    "tokenomics": "Phần lớn tổng cung cố định của $TAPS được dành cho cộng đồng sớm, tính theo số xu tích lũy, cấp độ công trình Tappy Town, chuỗi nhiệm vụ video và ví TON đã liên kết.",
+    "stepsHeading": "Các bước tham gia",
+    "steps": [
+      "Mở ứng dụng mini TapSwap chính thức trên Telegram (t.me/tapswap).",
+      "Nâng cấp Multitap, Energy Limit trong mục Boost và dùng booster miễn phí hàng ngày.",
+      "Vào mục Task xem video TapSwap Cinema và nhập mã bí mật để nhận thưởng lớn.",
+      "Xây dựng và nâng cấp các công trình trong Tappy Town để tạo thu nhập thụ động.",
+      "Liên kết ví Tonkeeper hoặc MyTonWallet trong mục Wallet để đủ điều kiện snapshot."
+    ],
+    "strategyHeading": "Chiến lược tối đa hóa $TAPS",
+    "strategy": "Ưu tiên hoàn thành mã video mỗi ngày để nhận 200.000–400.000 xu nhanh chóng, sau đó dồn tài nguyên nâng cấp các tòa nhà trọng điểm trong Tappy Town.",
+    "sybilHeading": "Bảo mật & Chống Sybil",
+    "sybilSafety": "Hệ thống kiểm tra nhịp chạm trên máy chủ để loại bỏ auto-clicker. Hãy thao tác thủ công và kết nối ví Tonkeeper chính chủ.",
+    "faqHeading": "Câu hỏi thường gặp",
+    "faqs": [
+      {
+        "q": "Mã TapSwap Cinema dùng để làm gì?",
+        "a": "Giúp nhận hàng trăm nghìn xu thưởng mỗi ngày từ các video chính thức."
+      },
+      {
+        "q": "Tappy Town có quan trọng không?",
+        "a": "Có, cấp độ thành phố ảnh hưởng trực tiếp đến hạng mức phân bổ $TAPS."
+      },
+      {
+        "q": "Nên kết nối ví nào?",
+        "a": "Tonkeeper hoặc MyTonWallet trên mạng TON."
+      }
+    ],
+    "ctaText": "Mở TapSwap",
+    "englishVersionLabel": "Bản tiếng Anh"
+  },
+  {
+    "id": "tapswap",
+    "slug": "es",
+    "lang": "es",
+    "flag": "🇪🇸",
+    "homeLabel": "Inicio",
+    "hubLabel": "Airdrops de Telegram",
+    "hubHref": "/es/airdrops-telegram/",
+    "title": "Guía Airdrop TapSwap (2026): Token $TAPS, Tappy Town y Códigos | Airdroplyx",
+    "description": "Cómo conseguir el airdrop de $TAPS en TapSwap para Telegram: mejoras de Tappy Town, códigos diarios de cine y conexión con Tonkeeper.",
+    "h1": "Guía del Airdrop de TapSwap ($TAPS) y Tappy Town en Telegram",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Distribución de Tokens $TAPS",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Día",
+    "overviewHeading": "¿Qué es TapSwap?",
+    "overview": "TapSwap es una de las mini-apps de Telegram más grandes del mundo con más de 70 millones de usuarios. Evolucionó hacia el simulador urbano Tappy Town y lanzará su token nativo $TAPS en la red TON.",
+    "tokenomicsHeading": "Tokenomics de $TAPS",
+    "tokenomics": "Un porcentaje clave del suministro fijo de $TAPS se reserva para la comunidad inicial según monedas acumuladas, nivel en Tappy Town, rachas de misiones de vídeo y billetera TON verificada.",
+    "stepsHeading": "Guía paso a paso",
+    "steps": [
+      "Abre la mini-app oficial de TapSwap en Telegram (t.me/tapswap).",
+      "Mejora Multitap y Energy Limit en la sección Boost y activa los potenciadores diarios.",
+      "Ve a la pestaña Task, mira los vídeos diarios de TapSwap Cinema e introduce los códigos secretos.",
+      "Construye y sube de nivel edificios en Tappy Town para generar ingresos pasivos por hora.",
+      "Conecta tu billetera Tonkeeper o MyTonWallet en la pestaña Wallet."
+    ],
+    "strategyHeading": "Estrategia para maximizar $TAPS",
+    "strategy": "Prioriza los códigos de cine diarios (200.000–400.000 monedas por vídeo) e invierte esas recompensas en mejorar TapFlix y centros de energía en Tappy Town.",
+    "sybilHeading": "Seguridad y Protección Anti-Sybil",
+    "sybilSafety": "TapSwap analiza el ritmo de pulsaciones en el servidor para bloquear autoclickers. Evita scripts automatizados y vincula una billetera Tonkeeper legítima.",
+    "faqHeading": "Preguntas Frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué son los códigos de TapSwap Cinema?",
+        "a": "Códigos ocultos en vídeos diarios que otorgan cientos de miles de monedas extra."
+      },
+      {
+        "q": "¿Influye Tappy Town en el airdrop?",
+        "a": "Sí, el nivel de tus edificios es un multiplicador directo para $TAPS."
+      },
+      {
+        "q": "¿Qué billetera usar?",
+        "a": "Tonkeeper o MyTonWallet en la red TON."
+      }
+    ],
+    "ctaText": "Abrir TapSwap",
+    "englishVersionLabel": "Versión en inglés"
+  },
+  {
+    "id": "tapswap",
+    "slug": "pt",
+    "lang": "pt",
+    "flag": "🇧🇷",
+    "homeLabel": "Início",
+    "hubLabel": "Airdrops Telegram",
+    "hubHref": "/pt/airdrops-telegram/",
+    "title": "Guia Airdrop TapSwap (2026): Token $TAPS e Tappy Town | Airdroplyx",
+    "description": "Aprenda a farmar $TAPS no mini-app TapSwap do Telegram com upgrades em Tappy Town, códigos diários de cinema e carteira Tonkeeper.",
+    "h1": "Guia do Airdrop TapSwap ($TAPS) e Tappy Town no Telegram",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Distribuição de Tokens $TAPS",
+    "costLabel": "Grátis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Dia",
+    "overviewHeading": "O que é o TapSwap?",
+    "overview": "TapSwap é um dos maiores mini-apps do Telegram, com mais de 70 milhões de jogadores. Hoje evoluiu para o construtor urbano Tappy Town e prepara o lançamento do token $TAPS na blockchain TON.",
+    "tokenomicsHeading": "Tokenomics do $TAPS",
+    "tokenomics": "Grande parte do fornecimento fixo de $TAPS é destinada à comunidade inicial, ponderada por saldo de moedas, nível dos prédios em Tappy Town, missões de vídeo e carteira TON conectada.",
+    "stepsHeading": "Passo a passo",
+    "steps": [
+      "Inicie o mini-app oficial do TapSwap no Telegram (t.me/tapswap).",
+      "Compre upgrades de Multitap e Energy Limit em Boost e use os boosters diários gratuitos.",
+      "Na aba Task, assista aos vídeos diários do TapSwap Cinema e insira os códigos secretos.",
+      "Na aba Town, construa e evolua edifícios em Tappy Town para renda passiva por hora.",
+      "Conecte sua carteira Tonkeeper ou MyTonWallet na aba Wallet."
+    ],
+    "strategyHeading": "Estratégia para maximizar $TAPS",
+    "strategy": "Foque nos códigos diários de cinema (200.000 a 400.000 moedas por vídeo) e reinvista tudo nos prédios de maior rendimento em Tappy Town.",
+    "sybilHeading": "Segurança e Anti-Sybil",
+    "sybilSafety": "O TapSwap detecta padrões robóticos de cliques no servidor. Não use auto-clickers e mantenha sua carteira Tonkeeper vinculada.",
+    "faqHeading": "Perguntas Frequentes",
+    "faqs": [
+      {
+        "q": "Para que servem os códigos do TapSwap Cinema?",
+        "a": "Eles liberam centenas de milhares de moedas bônus nos vídeos diários."
+      },
+      {
+        "q": "Tappy Town conta para o airdrop?",
+        "a": "Sim, o progresso da cidade eleva seu nível de elegibilidade para $TAPS."
+      },
+      {
+        "q": "Qual carteira conectar?",
+        "a": "Tonkeeper ou MyTonWallet na rede TON."
+      }
+    ],
+    "ctaText": "Abrir TapSwap",
+    "englishVersionLabel": "Versão em inglês"
+  },
+  {
+    "id": "tapswap",
+    "slug": "ko",
+    "lang": "ko",
+    "flag": "🇰🇷",
+    "homeLabel": "홈",
+    "hubLabel": "텔레그램 에어드랍",
+    "hubHref": "/ko/telegram-airdrops/",
+    "title": "TapSwap 에어드랍 가이드 (2026): $TAPS 토큰, Tappy Town & 시네마 코드 | Airdroplyx",
+    "description": "7천만 유저가 참여하는 텔레그램 미니앱 TapSwap에서 $TAPS 토큰 파밍, Tappy Town 업그레이드 및 시네마 코드 공략법을 확인하세요.",
+    "h1": "TapSwap ($TAPS) 텔레그램 에어드랍 & Tappy Town 공략",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "$TAPS 토큰 배포",
+    "costLabel": "무료 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "하루 5분",
+    "overviewHeading": "TapSwap이란?",
+    "overview": "TapSwap은 전 세계 7천만 명 이상이 사용하는 대표적인 텔레그램 Web3 미니앱으로, 도시 건설 게임 Tappy Town을 통해 TON 네트워크 기반 $TAPS 토큰 출시를 준비하고 있습니다.",
+    "tokenomicsHeading": "$TAPS 토크노믹스",
+    "tokenomics": "$TAPS 총 고정 발행량의 상당 부분이 초기 커뮤니티 에어드랍에 배정되며, 보유 코인, Tappy Town 건물 레벨, 시네마 미션 및 TON 지갑 연동 여부가 반영됩니다.",
+    "stepsHeading": "단계별 참여 방법",
+    "steps": [
+      "공식 TapSwap 텔레그램 미니앱(t.me/tapswap)을 실행합니다.",
+      "Boost 메뉴에서 Multitap과 Energy Limit을 업그레이드하고 무료 일일 부스터를 사용합니다.",
+      "Task 탭에서 매일 공개되는 TapSwap Cinema 영상을 확인하고 비밀 코드를 입력합니다.",
+      "Town 탭에서 Tappy Town 건물을 건설 및 업그레이드해 시간당 패시브 수익을 높입니다.",
+      "Wallet 탭에서 Tonkeeper 또는 MyTonWallet 지갑을 연결합니다."
+    ],
+    "strategyHeading": "$TAPS 수익 극대화 전략",
+    "strategy": "단순 탭보다 매일 20만~40만 코인을 주는 시네마 코드 미션을 우선 완료하고, 획득한 코인을 Tappy Town 건물 업그레이드에 집중 투자하세요.",
+    "sybilHeading": "보안 및 안티 시빌 정책",
+    "sybilSafety": "TapSwap은 서버 측 클릭 리듬 분석으로 오토클리커를 차단합니다. 수동 플레이와 시네마 미션, Tonkeeper 지갑 연결이 필수입니다.",
+    "faqHeading": "자주 묻는 질문",
+    "faqs": [
+      {
+        "q": "TapSwap 시네마 코드는 무엇인가요?",
+        "a": "매일 업로드되는 교육 영상 속 비밀 코드를 입력하면 대량의 보너스 코인을 받습니다."
+      },
+      {
+        "q": "Tappy Town 레벨이 중요한가요?",
+        "a": "네, 건물 업그레이드 수준이 $TAPS 에어드랍 등급에 직접 반영됩니다."
+      },
+      {
+        "q": "어떤 지갑을 연결하나요?",
+        "a": "TON 네트워크의 Tonkeeper 또는 MyTonWallet을 권장합니다."
+      }
+    ],
+    "ctaText": "TapSwap 시작하기",
+    "englishVersionLabel": "영문 버전"
+  },
+  {
+    "id": "tapswap",
+    "slug": "ja",
+    "lang": "ja",
+    "flag": "🇯🇵",
+    "homeLabel": "ホーム",
+    "hubLabel": "Telegramエアドロップ",
+    "hubHref": "/ja/telegram-airdrops/",
+    "title": "TapSwap エアドロップ攻略 (2026): $TAPS・Tappy Town・シネマコード | Airdroplyx",
+    "description": "7,000万人以上が利用するTelegramミニアプリTapSwapの$TAPSエアドロップ参加方法、Tappy Town育成、毎日のシネマコード手順を解説。",
+    "h1": "TapSwap ($TAPS) Telegramエアドロップ & Tappy Town攻略",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "$TAPS トークン配布",
+    "costLabel": "無料 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "1日5分",
+    "overviewHeading": "TapSwapとは？",
+    "overview": "TapSwapは世界7,000万人以上の登録者を誇るTelegramミニアプリです。都市開発ゲーム「Tappy Town」へと進化し、TONブロックチェーン上で$TAPSトークンのローンチを予定しています。",
+    "tokenomicsHeading": "$TAPS トケノミクス",
+    "tokenomics": "$TAPSの固定総供給量の多くが初期コミュニティのエアドロップに割り当てられ、保有コイン数、Tappy Townの建物レベル、動画ミッション達成数、TONウォレット連携で配分が決まります。",
+    "stepsHeading": "参加ステップ",
+    "steps": [
+      "公式TapSwap Telegramミニアプリ（t.me/tapswap）を起動します。",
+      "BoostセクションでMultitapとEnergy Limitを強化し、毎日の無料ブースターを活用します。",
+      "TaskタブのTapSwap Cinema動画を視聴し、シークレットコードを入力します。",
+      "TownタブでTappy Townの建物をアップグレードし、時間あたりのパッシブ収益を増やします。",
+      "WalletタブからTonkeeperまたはMyTonWalletを接続します。"
+    ],
+    "strategyHeading": "$TAPS獲得を最大化する戦略",
+    "strategy": "手動タップだけでなく、1本20万〜40万コインもらえる毎日のシネマコードを回収し、Tappy Townの主要施設の強化に投資しましょう。",
+    "sybilHeading": "セキュリティ・シビル対策",
+    "sybilSafety": "TapSwapはサーバー側でタップ間隔を検証し、自動クリッカーを排除します。通常操作を心がけ、Tonkeeperウォレットを連携してください。",
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "シネマコードのメリットは？",
+        "a": "毎日の動画コード入力で数十万コインを効率よく獲得できます。"
+      },
+      {
+        "q": "Tappy Townは重要ですか？",
+        "a": "はい、建物の強化レベルが$TAPS配布ランクに直結します。"
+      },
+      {
+        "q": "対応ウォレットは？",
+        "a": "TONネットワークのTonkeeperまたはMyTonWalletです。"
+      }
+    ],
+    "ctaText": "TapSwapを開く",
+    "englishVersionLabel": "英語版"
+  },
+  {
+    "id": "tapswap",
+    "slug": "ar",
+    "lang": "ar",
+    "flag": "🇸🇦",
+    "homeLabel": "الرئيسية",
+    "hubLabel": "إيردروبات تيليجرام",
+    "hubHref": "/ar/telegram-airdrops/",
+    "title": "دليل إيردروب TapSwap (2026): عملة $TAPS وTappy Town والأكواد | Airdroplyx",
+    "description": "دليل شامل لكسب عملة $TAPS عبر تطبيق تيليجرام المصغر TapSwap مع ترقية مدينة Tappy Town وأكواد السينما اليومية.",
+    "h1": "دليل إيردروب TapSwap ($TAPS) وبناء Tappy Town على تيليجرام",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "توزيع عملات $TAPS",
+    "costLabel": "مجاني ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 دقائق يومياً",
+    "overviewHeading": "ما هو TapSwap؟",
+    "overview": "يُعد TapSwap أحد أكبر تطبيقات تيليجرام المصغرة في عالم الويب 3 بأكثر من 70 مليون مستخدم. تطور المشروع إلى لعبة بناء المدن Tappy Town ويستعد لإطلاق عملته $TAPS على شبكة TON.",
+    "tokenomicsHeading": "اقتصاديات عملة $TAPS",
+    "tokenomics": "تم تخصيص نسبة كبيرة من المعروض الثابت لعملة $TAPS لتوزيع الإيردروب المجتمعي بناءً على إجمالي العملات، ومستويات مباني Tappy Town، وسلسلة مهام الفيديو، وربط محفظة TON.",
+    "stepsHeading": "خطوات المشاركة",
+    "steps": [
+      "افتح تطبيق TapSwap الرسمي داخل تيليجرام (t.me/tapswap).",
+      "قم بترقية Multitap وEnergy Limit من قسم Boost واستخدم المعززات اليومية المجانية.",
+      "انتقل إلى تبويب Task وشاهد فيديوهات TapSwap Cinema اليومية لإدخال الأكواد السرية.",
+      "قم ببناء وترقية المنشآت في Tappy Town لتحقيق دخل سلبي بالساعة.",
+      "اربط محفظة Tonkeeper أو MyTonWallet من تبويب Wallet."
+    ],
+    "strategyHeading": "استراتيجية تعظيم أرباح $TAPS",
+    "strategy": "ركز على أكواد السينما اليومية التي تمنح 200,000 إلى 400,000 عملة لكل فيديو، واستثمرها في ترقية مباني Tappy Town ذات العائد الأعلى.",
+    "sybilHeading": "الأمان ومكافحة Sybil",
+    "sybilSafety": "يراقب TapSwap إيقاع النقر عبر الخادم لاكتشاف برامج النقر التلقائي. استخدم اللعب اليدوي واربط محفظة Tonkeeper موثوقة.",
+    "faqHeading": "الأسئلة الشائعة",
+    "faqs": [
+      {
+        "q": "ما فائدة أكواد TapSwap Cinema؟",
+        "a": "تمنحك مئات الآلاف من العملات الإضافية يومياً عند إدخال الرمز الصحيح."
+      },
+      {
+        "q": "هل مدينة Tappy Town مهمة للإيردروب؟",
+        "a": "نعم، مستوى المباني يرفع فئة التخصيص الخاصة بك لعملة $TAPS."
+      },
+      {
+        "q": "ما المحفظة المناسبة للربط؟",
+        "a": "محفظة Tonkeeper أو MyTonWallet على شبكة TON."
+      }
+    ],
+    "ctaText": "ابدأ TapSwap",
+    "englishVersionLabel": "النسخة الإنجليزية"
+  },
+  {
+    "id": "tapswap",
+    "slug": "de",
+    "lang": "de",
+    "flag": "🇩🇪",
+    "homeLabel": "Startseite",
+    "hubLabel": "Telegram-Airdrops",
+    "hubHref": "/de/telegram-airdrops/",
+    "title": "TapSwap Airdrop-Guide (2026): $TAPS Token, Tappy Town & Codes | Airdroplyx",
+    "description": "So sicherst du dir $TAPS Token in der Telegram-Mini-App TapSwap: Tappy Town ausbauen, tägliche Cinema-Codes einlösen und Tonkeeper verbinden.",
+    "h1": "TapSwap ($TAPS) Telegram-Airdrop & Tappy Town Guide",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "$TAPS Token-Verteilung",
+    "costLabel": "Kostenlos ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Tag",
+    "overviewHeading": "Was ist TapSwap?",
+    "overview": "TapSwap gehört mit über 70 Millionen Nutzern zu den größten Telegram-Mini-Apps weltweit. Aus dem Klickspiel entstand der Städtebauer Tappy Town, bevor der native Token $TAPS auf der TON-Blockchain startet.",
+    "tokenomicsHeading": "$TAPS Tokenomics",
+    "tokenomics": "Ein großer Teil des festen $TAPS-Angebots ist für frühe Community-Airdrops reserviert. Bewertet werden Gesamtpunkte, Tappy-Town-Gebäudelevel, Video-Missionen und eine verbundene TON-Wallet.",
+    "stepsHeading": "Schritt-für-Schritt-Anleitung",
+    "steps": [
+      "Starte die offizielle TapSwap Telegram-Mini-App (t.me/tapswap).",
+      "Verbessere Multitap und Energy Limit unter Boost und nutze tägliche Gratis-Booster.",
+      "Öffne den Tab Task, schaue die täglichen TapSwap-Cinema-Videos und gib die Geheimcodes ein.",
+      "Baue und upgrade Gebäude in Tappy Town für passives Stundeneinkommen.",
+      "Verbinde deine Non-Custodial-Wallet (Tonkeeper oder MyTonWallet) im Tab Wallet."
+    ],
+    "strategyHeading": "Strategie für maximale $TAPS-Ausbeute",
+    "strategy": "Nimm täglich alle Cinema-Codes mit (200.000–400.000 Münzen pro Video) und investiere die Gewinne konsequent in Tappy-Town-Upgrades.",
+    "sybilHeading": "Sicherheit & Anti-Sybil-Schutz",
+    "sybilSafety": "TapSwap prüft Klickmuster serverseitig gegen Auto-Clicker. Spiele manuell und hinterlege eine aktive Tonkeeper-Wallet.",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Was bringen TapSwap Cinema-Codes?",
+        "a": "Jeder gültige Videocode schaltet Hunderttausende Bonusmünzen sofort frei."
+      },
+      {
+        "q": "Wie wichtig ist Tappy Town?",
+        "a": "Gebäudestufen beeinflussen deinen $TAPS-Airdrop-Multiplikator direkt."
+      },
+      {
+        "q": "Welche Wallet wird unterstützt?",
+        "a": "Tonkeeper oder MyTonWallet im TON-Netzwerk."
+      }
+    ],
+    "ctaText": "TapSwap starten",
+    "englishVersionLabel": "Englische Version"
+  },
+  {
+    "id": "tapswap",
+    "slug": "fr",
+    "lang": "fr",
+    "flag": "🇫🇷",
+    "homeLabel": "Accueil",
+    "hubLabel": "Airdrops Telegram",
+    "hubHref": "/fr/airdrops-telegram/",
+    "title": "Guide Airdrop TapSwap (2026) : Jeton $TAPS, Tappy Town et Codes | Airdroplyx",
+    "description": "Comment obtenir l’airdrop $TAPS sur la mini-app Telegram TapSwap : amélioration de Tappy Town, codes cinéma quotidiens et portefeuille Tonkeeper.",
+    "h1": "Guide de l’Airdrop Telegram TapSwap ($TAPS) & Tappy Town",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Distribution de jetons $TAPS",
+    "costLabel": "Gratuit ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Jour",
+    "overviewHeading": "Qu’est-ce que TapSwap ?",
+    "overview": "TapSwap est l’une des plus grandes mini-apps Telegram au monde avec plus de 70 millions d’utilisateurs. Évoluant vers le jeu de gestion Tappy Town, le projet prépare le lancement du jeton $TAPS sur TON.",
+    "tokenomicsHeading": "Tokenomics de $TAPS",
+    "tokenomics": "Une part majeure de l’offre fixe de $TAPS est réservée à la communauté initiale selon les pièces accumulées, le niveau des bâtiments Tappy Town, les quêtes vidéo et le portefeuille TON lié.",
+    "stepsHeading": "Étapes de participation",
+    "steps": [
+      "Lancez la mini-app officielle TapSwap sur Telegram (t.me/tapswap).",
+      "Améliorez Multitap et Energy Limit dans Boost et activez les boosters gratuits quotidiens.",
+      "Dans l’onglet Task, regardez les vidéos TapSwap Cinema et saisissez les codes secrets.",
+      "Construisez et améliorez vos bâtiments dans Tappy Town pour un revenu horaire passif.",
+      "Connectez votre portefeuille Tonkeeper ou MyTonWallet dans l’onglet Wallet."
+    ],
+    "strategyHeading": "Stratégie pour maximiser $TAPS",
+    "strategy": "Validez les codes cinéma quotidiens (200 000 à 400 000 pièces par vidéo) et réinvestissez vos gains dans les bâtiments clés de Tappy Town.",
+    "sybilHeading": "Sécurité et Protection Anti-Sybil",
+    "sybilSafety": "TapSwap vérifie le rythme des clics côté serveur pour bloquer les auto-clickers. Jouez manuellement et liez un portefeuille Tonkeeper actif.",
+    "faqHeading": "Questions Fréquentes",
+    "faqs": [
+      {
+        "q": "À quoi servent les codes TapSwap Cinema ?",
+        "a": "Ils rapportent des centaines de milliers de pièces bonus chaque jour."
+      },
+      {
+        "q": "Tappy Town compte-t-il pour l’airdrop ?",
+        "a": "Oui, le niveau de votre ville augmente directement votre allocation $TAPS."
+      },
+      {
+        "q": "Quel portefeuille connecter ?",
+        "a": "Tonkeeper ou MyTonWallet sur le réseau TON."
+      }
+    ],
+    "ctaText": "Lancer TapSwap",
+    "englishVersionLabel": "Version anglaise"
+  },
+  {
+    "id": "tapswap",
+    "slug": "uk",
+    "lang": "uk",
+    "flag": "🇺🇦",
+    "homeLabel": "Головна",
+    "hubLabel": "Telegram Аірдропи",
+    "hubHref": "/uk/telegram-airdrops/",
+    "title": "Гайд по аірдропу TapSwap (2026): токен $TAPS, Tappy Town і коди | Airdroplyx",
+    "description": "Як отримати токени $TAPS у Telegram міні-додатку TapSwap: розвиток Tappy Town, щоденні коди Cinema та підключення Tonkeeper.",
+    "h1": "Аірдроп TapSwap ($TAPS): гайд по Tappy Town у Telegram",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Розподіл токенів $TAPS",
+    "costLabel": "Безкоштовно ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 хв/день",
+    "overviewHeading": "Що таке TapSwap?",
+    "overview": "TapSwap — один із найбільших Telegram міні-додатків у світі з понад 70 млн гравців. Проєкт виріс у містобудівний симулятор Tappy Town і готує запуск токена $TAPS у мережі TON.",
+    "tokenomicsHeading": "Токеноміка $TAPS",
+    "tokenomics": "Значна частка фіксованої емісії $TAPS виділена для ранньої спільноти з урахуванням монет, рівня будівель Tappy Town, відеозавдань та прив’язаного гаманця TON.",
+    "stepsHeading": "Покрокова інструкція",
+    "steps": [
+      "Запустіть офіційний міні-додаток TapSwap у Telegram (t.me/tapswap).",
+      "Покращуйте Multitap і Energy Limit у розділі Boost та використовуйте щоденні бустери.",
+      "У вкладці Task переглядайте відео TapSwap Cinema та вводьте секретні коди.",
+      "Розвивайте будівлі в Tappy Town для отримання пасивного погодинного доходу.",
+      "Підключіть гаманець Tonkeeper або MyTonWallet у вкладці Wallet."
+    ],
+    "strategyHeading": "Стратегія максимізації $TAPS",
+    "strategy": "Забирайте по 200 000–400 000 монет за кожен щоденний відеокод і вкладайте їх у покращення будівель Tappy Town.",
+    "sybilHeading": "Безпека та анти-сибіл захист",
+    "sybilSafety": "Сервер аналізує ритм натискань для блокування автоклікерів. Виконуйте дії вручну та підключіть гаманець Tonkeeper.",
+    "faqHeading": "Часті запитання",
+    "faqs": [
+      {
+        "q": "Для чого потрібні коди TapSwap Cinema?",
+        "a": "Вони дають сотні тисяч бонусних монет за перегляд щоденних відео."
+      },
+      {
+        "q": "Чи важливий Tappy Town для аірдропу?",
+        "a": "Так, рівень міста напряму підвищує ваш множник $TAPS."
+      },
+      {
+        "q": "Який гаманець підключити?",
+        "a": "Tonkeeper або MyTonWallet у мережі TON."
+      }
+    ],
+    "ctaText": "Відкрити TapSwap",
+    "englishVersionLabel": "Англійська версія"
+  },
+  {
+    "id": "tapswap",
+    "slug": "zh",
+    "lang": "zh-CN",
+    "flag": "🇨🇳",
+    "homeLabel": "首页",
+    "hubLabel": "Telegram 空投",
+    "hubHref": "/zh/telegram-airdrops/",
+    "title": "TapSwap 空投指南 (2026)：$TAPS 代币、Tappy Town 与影院代码 | Airdroplyx",
+    "description": "拥有超 7000 万用户的 Telegram 小程序 TapSwap 完整空投教程：Tappy Town 升级、每日视频密码及 TON 钱包绑定。",
+    "h1": "TapSwap ($TAPS) Telegram 空投与 Tappy Town 攻略",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "$TAPS 代币空投分配",
+    "costLabel": "免费 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "每天 5 分钟",
+    "overviewHeading": "什么是 TapSwap？",
+    "overview": "TapSwap 是全球用户量突破 7000 万的头部 Telegram Web3 小程序，现已从点击玩法升级为模拟经营游戏 Tappy Town，并确认在 TON 链上发行原生代币 $TAPS。",
+    "tokenomicsHeading": "$TAPS 代币经济学",
+    "tokenomics": "$TAPS 固定总供应量的很大比例将空投给早期社区，分配权重取决于累计金币、Tappy Town 建筑等级、视频任务连续记录以及已验证的 TON 钱包。",
+    "stepsHeading": "参与步骤",
+    "steps": [
+      "打开官方 TapSwap Telegram 小程序（t.me/tapswap）。",
+      "在 Boost 中升级 Multitap 与 Energy Limit，并每日领取免费加速器。",
+      "前往 Task 标签观看每日 TapSwap Cinema 视频并输入隐藏代码。",
+      "在 Town 标签建造并升级 Tappy Town 建筑，获取每小时被动收益。",
+      "在 Wallet 标签绑定 Tonkeeper 或 MyTonWallet 非托管钱包。"
+    ],
+    "strategyHeading": "最大化 $TAPS 收益策略",
+    "strategy": "优先完成每日视频密码任务（每条视频可获 20 万至 40 万金币），再将金币投入 Tappy Town 核心建筑升级。",
+    "sybilHeading": "安全与反女巫机制",
+    "sybilSafety": "TapSwap 在服务器端检测点击节奏以拦截自动连点器。请保持手动操作并绑定真实的 Tonkeeper 钱包。",
+    "faqHeading": "常见问题",
+    "faqs": [
+      {
+        "q": "TapSwap 影院代码有什么用？",
+        "a": "每日视频中的隐藏代码可一次性奖励数十万枚金币。"
+      },
+      {
+        "q": "Tappy Town 重要吗？",
+        "a": "非常重要，建筑等级直接决定您的 $TAPS 空投权重。"
+      },
+      {
+        "q": "支持哪些钱包？",
+        "a": "TON 网络的 Tonkeeper 或 MyTonWallet。"
+      }
+    ],
+    "ctaText": "启动 TapSwap",
+    "englishVersionLabel": "英文版本"
+  },
+  {
+    "id": "tapswap",
+    "slug": "hi",
+    "lang": "hi",
+    "flag": "🇮🇳",
+    "homeLabel": "होम",
+    "hubLabel": "Telegram एयरड्रॉप",
+    "hubHref": "/hi/telegram-airdrops/",
+    "title": "TapSwap एयरड्रॉप गाइड (2026): $TAPS टोकन और Tappy Town | Airdroplyx",
+    "description": "70M+ यूज़र्स वाले Telegram मिनी-ऐप TapSwap से $TAPS टोकन पाने, Tappy Town अपग्रेड और डेली सिनेमा कोड की पूरी हिंदी गाइड।",
+    "h1": "TapSwap ($TAPS) Telegram एयरड्रॉप और Tappy Town गाइड",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "$TAPS टोकन वितरण",
+    "costLabel": "मुफ़्त ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 मिनट/दिन",
+    "overviewHeading": "TapSwap क्या है?",
+    "overview": "TapSwap 7 करोड़ से अधिक पंजीकृत खिलाड़ियों के साथ Telegram के सबसे बड़े Web3 मिनी-ऐप्स में से एक है। यह अब Tappy Town सिटी-बिल्डर गेम बन चुका है और TON नेटवर्क पर $TAPS टोकन लॉन्च करने जा रहा है।",
+    "tokenomicsHeading": "$TAPS टोकनॉमिक्स",
+    "tokenomics": "$TAPS की कुल सप्लाई का बड़ा हिस्सा शुरुआती कम्युनिटी एयरड्रॉप के लिए आरक्षित है, जो कुल कॉइन्स, Tappy Town बिल्डिंग लेवल, वीडियो क्वेस्ट और TON वॉलेट कनेक्शन पर निर्भर करता है।",
+    "stepsHeading": "शामिल होने के चरण",
+    "steps": [
+      "आधिकारिक TapSwap Telegram मिनी-ऐप (t.me/tapswap) खोलें।",
+      "Boost सेक्शन में Multitap और Energy Limit अपग्रेड करें और डेली बूस्टर इस्तेमाल करें।",
+      "Task टैब में रोज़ाना TapSwap Cinema वीडियो देखकर सीक्रेट कोड दर्ज करें।",
+      "पैसिव कमाई के लिए Town टैब में Tappy Town इमारतों को अपग्रेड करें।",
+      "Wallet टैब में अपना Tonkeeper या MyTonWallet कनेक्ट करें।"
+    ],
+    "strategyHeading": "$TAPS कमाई बढ़ाने की रणनीति",
+    "strategy": "सिर्फ टैप करने के बजाय डेली सिनेमा कोड से 2,00,000–4,00,000 बोनस कॉइन लें और उन्हें Tappy Town के अपग्रेड में लगाएं।",
+    "sybilHeading": "सुरक्षा और एंटी-सिबिल नियम",
+    "sybilSafety": "TapSwap सर्वर पर क्लिक पैटर्न की जांच कर ऑटो-क्लिकर को ब्लॉक करता है। मैन्युअल रूप से खेलें और Tonkeeper वॉलेट लिंक करें।",
+    "faqHeading": "अक्सर पूछे जाने वाले प्रश्न",
+    "faqs": [
+      {
+        "q": "TapSwap सिनेमा कोड क्या हैं?",
+        "a": "रोज़ाना वीडियो में मिलने वाले कोड से लाखों बोनस कॉइन मिलते हैं।"
+      },
+      {
+        "q": "क्या Tappy Town ज़रूरी है?",
+        "a": "हाँ, बिल्डिंग लेवल आपकी $TAPS पात्रता को बढ़ाता है।"
+      },
+      {
+        "q": "कौन-सा वॉलेट जोड़ें?",
+        "a": "TON नेटवर्क पर Tonkeeper या MyTonWallet।"
+      }
+    ],
+    "ctaText": "TapSwap खोलें",
+    "englishVersionLabel": "अंग्रेज़ी संस्करण"
+  },
+  {
+    "id": "tapswap",
+    "slug": "it",
+    "lang": "it",
+    "flag": "🇮🇹",
+    "homeLabel": "Home",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/it/airdrop-telegram/",
+    "title": "Guida Airdrop TapSwap (2026): Token $TAPS e Tappy Town | Airdroplyx",
+    "description": "Come ottenere l’airdrop $TAPS su TapSwap per Telegram: potenziamenti Tappy Town, codici cinema giornalieri e wallet Tonkeeper.",
+    "h1": "Guida Airdrop Telegram TapSwap ($TAPS) & Tappy Town",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Distribuzione Token $TAPS",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Giorno",
+    "overviewHeading": "Cos’è TapSwap?",
+    "overview": "TapSwap è una delle mini-app Telegram più grandi al mondo con oltre 70 milioni di utenti. Evoluta nel simulatore urbano Tappy Town, lancerà il token $TAPS sulla blockchain TON.",
+    "tokenomicsHeading": "Tokenomics di $TAPS",
+    "tokenomics": "Gran parte dell’offerta fissa di $TAPS è riservata all’airdrop comunitario iniziale in base a monete accumulate, livello edifici in Tappy Town, missioni video e wallet TON verificato.",
+    "stepsHeading": "Guida passo dopo passo",
+    "steps": [
+      "Avvia la mini-app ufficiale TapSwap su Telegram (t.me/tapswap).",
+      "Potenzia Multitap ed Energy Limit in Boost e attiva i booster giornalieri gratuiti.",
+      "Nella scheda Task guarda i video giornalieri di TapSwap Cinema e inserisci i codici segreti.",
+      "Costruisci e migliora gli edifici in Tappy Town per generare rendita passiva oraria.",
+      "Collega il wallet Tonkeeper o MyTonWallet nella scheda Wallet."
+    ],
+    "strategyHeading": "Strategia per massimizzare $TAPS",
+    "strategy": "Riscatta ogni giorno i codici cinema (200.000–400.000 monete a video) e reinvesti tutto negli edifici principali di Tappy Town.",
+    "sybilHeading": "Sicurezza e Anti-Sybil",
+    "sybilSafety": "TapSwap analizza il ritmo dei tocchi lato server per bloccare gli auto-clicker. Gioca manualmente e collega un wallet Tonkeeper reale.",
+    "faqHeading": "Domande Frequenti",
+    "faqs": [
+      {
+        "q": "A cosa servono i codici TapSwap Cinema?",
+        "a": "Sbloccano centinaia di migliaia di monete bonus ogni giorno."
+      },
+      {
+        "q": "Tappy Town influisce sull’airdrop?",
+        "a": "Sì, i livelli degli edifici aumentano il moltiplicatore $TAPS."
+      },
+      {
+        "q": "Quale wallet collegare?",
+        "a": "Tonkeeper o MyTonWallet su rete TON."
+      }
+    ],
+    "ctaText": "Apri TapSwap",
+    "englishVersionLabel": "Versione inglese"
+  },
+  {
+    "id": "tapswap",
+    "slug": "pl",
+    "lang": "pl",
+    "flag": "🇵🇱",
+    "homeLabel": "Strona główna",
+    "hubLabel": "Airdropy Telegram",
+    "hubHref": "/pl/airdrop-telegram/",
+    "title": "Poradnik Airdrop TapSwap (2026): Token $TAPS i Tappy Town | Airdroplyx",
+    "description": "Jak zdobyć airdrop $TAPS w mini-aplikacji Telegram TapSwap: rozbudowa Tappy Town, codzienne kody Cinema i portfel Tonkeeper.",
+    "h1": "Poradnik Airdrop Telegram TapSwap ($TAPS) i Tappy Town",
+    "badge": "Telegram • Tappy Town • TON",
+    "rewardLabel": "Dystrybucja tokenów $TAPS",
+    "costLabel": "Darmowy ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Dzień",
+    "overviewHeading": "Czym jest TapSwap?",
+    "overview": "TapSwap to jedna z największych mini-aplikacji Telegrama z ponad 70 mln graczy. Projekt rozwinął się w grę miejską Tappy Town i przygotowuje start tokena $TAPS w sieci TON.",
+    "tokenomicsHeading": "Tokenomia $TAPS",
+    "tokenomics": "Znaczna część stałej podaży $TAPS trafi do wczesnej społeczności na podstawie liczby monet, poziomów budynków Tappy Town, serii zadań wideo i podpiętego portfela TON.",
+    "stepsHeading": "Instrukcja krok po kroku",
+    "steps": [
+      "Uruchom oficjalną mini-aplikację TapSwap na Telegramie (t.me/tapswap).",
+      "Ulepsz Multitap oraz Energy Limit w sekcji Boost i korzystaj z darmowych boosterów.",
+      "W zakładce Task oglądaj codzienne filmy TapSwap Cinema i wpisuj tajne kody.",
+      "Buduj i ulepszaj obiekty w Tappy Town, aby generować pasywny przychód godzinowy.",
+      "Podłącz portfel Tonkeeper lub MyTonWallet w zakładce Wallet."
+    ],
+    "strategyHeading": "Strategia maksymalizacji $TAPS",
+    "strategy": "Skup się na codziennych kodach wideo (200 000–400 000 monet za film) i inwestuj zdobyte środki w rozwój budynków Tappy Town.",
+    "sybilHeading": "Bezpieczeństwo i Anti-Sybil",
+    "sybilSafety": "TapSwap sprawdza rytm kliknięć po stronie serwera, eliminując auto-clickery. Graj ręcznie i podłącz portfel Tonkeeper.",
+    "faqHeading": "Najczęstsze Pytania",
+    "faqs": [
+      {
+        "q": "Do czego służą kody TapSwap Cinema?",
+        "a": "Dają setki tysięcy bonusowych monet za codzienne filmy edukacyjne."
+      },
+      {
+        "q": "Czy Tappy Town ma znaczenie dla airdropu?",
+        "a": "Tak, poziom miasta bezpośrednio podnosi mnożnik alokacji $TAPS."
+      },
+      {
+        "q": "Jaki portfel podłączyć?",
+        "a": "Tonkeeper lub MyTonWallet w sieci TON."
+      }
+    ],
+    "ctaText": "Uruchom TapSwap",
+    "englishVersionLabel": "Wersja angielska"
+  },
+  // ================= TIME FARM (16 LANGUAGES) =================,
+  {
+    "id": "time-farm",
+    "slug": "tr",
+    "lang": "tr",
+    "flag": "🇹🇷",
+    "homeLabel": "Ana Sayfa",
+    "hubLabel": "Telegram Airdropları",
+    "hubHref": "/tr/telegram-airdroplari/",
+    "title": "Time Farm Airdrop Rehberi (2026): $SECOND Token & Chrono.tech | Airdroplyx",
+    "description": "Chrono.tech imzalı Telegram mini uygulaması Time Farm ile her 4 saatte bir $SECOND token kazanma, Oracle of Time soruları ve staking rehberi.",
+    "h1": "Time Farm ($SECOND) Telegram Airdrop ve Staking Rehberi",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "$SECOND Token Hasadı",
+    "costLabel": "Ücretsiz ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "Günde 3 Dk",
+    "overviewHeading": "Time Farm Nedir?",
+    "overview": "Time Farm, Web3 İK ve ödeme çözümleri sunan köklü Chrono.tech şirketi tarafından geliştirilen resmi Telegram mini uygulamasıdır. Kullanıcılar 4 saatlik zamanlayıcıyı başlatarak ücretsiz $SECOND token toplar ve uygulama içi kasalarda stake edebilir.",
+    "tokenomicsHeading": "$SECOND Tokenomisi",
+    "tokenomics": "Biriktirilen $SECOND tokenları Chrono.tech laborX ve ödeme ekosisteminde takas edilebilir varlıklara ve platform avantajlarına dönüştürülmek üzere tasarlanmıştır.",
+    "stepsHeading": "Adım Adım Katılım Rehberi",
+    "steps": [
+      "Resmi Time Farm Telegram Botunu (t.me/TimeFarmCryptoBot) başlatın.",
+      "\"Start\" butonuna dokunarak 4 saatlik $SECOND hasat sayacını aktif edin.",
+      "Her 4 saatte bir giriş yaparak biriken $SECOND bakiyenizi talep edin ve sayacı yenileyin.",
+      "Günlük \"Oracle of Time\" sorusunu yanıtlayarak anında 100.000 bonus token kazanın.",
+      "Kazandığınız tokenları staking kasalarına yatırın ve profil bölümünden Tonkeeper cüzdanınızı bağlayın."
+    ],
+    "strategyHeading": "$SECOND Kazancını Artırma Stratejisi",
+    "strategy": "4 saatlik döngüyü kaçırmayın, günlük Oracle of Time bilmecesinden gelen 100.000 tokenı hemen stake kasasına aktarın ve saat yükseltmelerini açarak hasat hızını katlayın.",
+    "sybilHeading": "Güvenlik ve Anti-Sybil Koruması",
+    "sybilSafety": "Chrono.tech; IP bütünlüğü kontrolleri, cüzdan yaşı doğrulaması ve günlük bilgi soruları ile otomatik botları sistemden eler.",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Time Farm kim tarafından geliştirildi?",
+        "a": "Regüle Web3 fintech şirketi Chrono.tech ekibi tarafından geliştirilmiştir."
+      },
+      {
+        "q": "Tokenları ne sıklıkla toplamalıyım?",
+        "a": "Sayaç durmadan her 4 saatte bir claim yapmanız gerekir."
+      },
+      {
+        "q": "Oracle of Time ödülü nedir?",
+        "a": "Günlük kripto/tarih sorusunu doğru bildiğinizde 100.000 bonus $SECOND kazanırsınız."
+      }
+    ],
+    "ctaText": "Time Farm'ı Başlat",
+    "englishVersionLabel": "İngilizce Sürüm"
+  },
+  {
+    "id": "time-farm",
+    "slug": "ru",
+    "lang": "ru",
+    "flag": "🇷🇺",
+    "homeLabel": "Главная",
+    "hubLabel": "Telegram Аирдропы",
+    "hubHref": "/ru/telegram-airdrops/",
+    "title": "Гайд по аирдропу Time Farm (2026): токен $SECOND от Chrono.tech | Airdroplyx",
+    "description": "Как фармить $SECOND в Telegram-боте Time Farm каждые 4 часа, решать квиз Oracle of Time и получать доход от стейкинга.",
+    "h1": "Аирдроп Time Farm ($SECOND): гайд по фармингу и стейкингу",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Фарминг токенов $SECOND",
+    "costLabel": "Бесплатно ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 мин/день",
+    "overviewHeading": "Что такое Time Farm?",
+    "overview": "Time Farm — официальное мини-приложение в Telegram от Web3-компании Chrono.tech. Пользователи запускают 4-часовой таймер для добычи токенов $SECOND и могут отправлять их в стейкинг прямо внутри бота.",
+    "tokenomicsHeading": "Токеномика $SECOND",
+    "tokenomics": "Накопленные токены $SECOND предназначены для конвертации в торгуемые активы и получения бонусов в экосистеме Chrono.tech и LaborX.",
+    "stepsHeading": "Пошаговая инструкция",
+    "steps": [
+      "Откройте официального бота Time Farm в Telegram (t.me/TimeFarmCryptoBot).",
+      "Нажмите Start, чтобы запустить 4-часовой таймер добычи $SECOND.",
+      "Заходите каждые 4 часа, забирайте накопленные токены и перезапускайте таймер.",
+      "Отвечайте на ежедневный вопрос Oracle of Time и получайте по 100 000 бонусных токенов.",
+      "Помещайте токены в стейкинг-хранилища и привяжите кошелёк Tonkeeper в профиле."
+    ],
+    "strategyHeading": "Стратегия максимизации $SECOND",
+    "strategy": "Перезапускайте таймер каждые 4 часа, обязательно решайте ежедневный квиз Oracle of Time и реинвестируйте баланс в стейкинг для сложного процента.",
+    "sybilHeading": "Безопасность и анти-сибил защита",
+    "sybilSafety": "Chrono.tech применяет проверку IP, возраста кошелька и ежедневные вопросы на знания для защиты от скриптов и ферм.",
+    "faqHeading": "Частые вопросы",
+    "faqs": [
+      {
+        "q": "Кто создал Time Farm?",
+        "a": "Известная Web3-финтех компания Chrono.tech."
+      },
+      {
+        "q": "Как часто нужно собирать токены?",
+        "a": "Каждые 4 часа до остановки таймера."
+      },
+      {
+        "q": "Что даёт Oracle of Time?",
+        "a": "Мгновенную награду в 100 000 токенов $SECOND за правильный ответ."
+      }
+    ],
+    "ctaText": "Запустить Time Farm",
+    "englishVersionLabel": "Английская версия"
+  },
+  {
+    "id": "time-farm",
+    "slug": "id",
+    "lang": "id",
+    "flag": "🇮🇩",
+    "homeLabel": "Beranda",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/id/airdrop-telegram/",
+    "title": "Panduan Airdrop Time Farm (2026): Token $SECOND & Chrono.tech | Airdroplyx",
+    "description": "Cara klaim token $SECOND setiap 4 jam di bot Telegram Time Farm dari Chrono.tech, jawab kuis Oracle of Time, dan staking.",
+    "h1": "Panduan Airdrop Telegram Time Farm ($SECOND) & Staking",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Panen Token $SECOND",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Mnt/Hari",
+    "overviewHeading": "Apa Itu Time Farm?",
+    "overview": "Time Farm adalah aplikasi mini Telegram resmi yang dibuat oleh perusahaan Web3 Chrono.tech. Pengguna cukup mengaktifkan timer 4 jam untuk memanen token $SECOND dan melakukan staking di dalam aplikasi.",
+    "tokenomicsHeading": "Tokenomics $SECOND",
+    "tokenomics": "Token $SECOND yang dikumpulkan dijadwalkan untuk dikonversi menjadi aset kripto yang dapat diperdagangkan serta utilitas di ekosistem Chrono.tech dan LaborX.",
+    "stepsHeading": "Langkah Partisipasi",
+    "steps": [
+      "Buka bot resmi Time Farm di Telegram (t.me/TimeFarmCryptoBot).",
+      "Tekan Start untuk memulai timer panen 4 jam token $SECOND.",
+      "Kembali setiap 4 jam untuk klaim saldo dan memulai ulang timer.",
+      "Jawab pertanyaan harian Oracle of Time untuk hadiah instan 100.000 token.",
+      "Masukkan token ke vault staking dan hubungkan dompet Tonkeeper di profil."
+    ],
+    "strategyHeading": "Strategi Maksimalkan $SECOND",
+    "strategy": "Jaga konsistensi klaim tiap 4 jam, selesaikan kuis Oracle of Time setiap hari, dan tingkatkan level jam farming agar kecepatan panen naik.",
+    "sybilHeading": "Keamanan & Anti-Sybil",
+    "sybilSafety": "Chrono.tech memverifikasi integritas IP, usia dompet, dan kuis harian untuk mencegah bot otomatis.",
+    "faqHeading": "Pertanyaan Umum",
+    "faqs": [
+      {
+        "q": "Siapa pengembang Time Farm?",
+        "a": "Perusahaan fintech Web3 teregulasi bernama Chrono.tech."
+      },
+      {
+        "q": "Seberapa sering harus klaim?",
+        "a": "Setiap 4 jam sekali sebelum timer berhenti."
+      },
+      {
+        "q": "Apa hadiah Oracle of Time?",
+        "a": "100.000 token $SECOND gratis setiap hari."
+      }
+    ],
+    "ctaText": "Buka Time Farm",
+    "englishVersionLabel": "Versi Inggris"
+  },
+  {
+    "id": "time-farm",
+    "slug": "vi",
+    "lang": "vi",
+    "flag": "🇻🇳",
+    "homeLabel": "Trang chủ",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/vi/airdrop-telegram/",
+    "title": "Hướng dẫn Airdrop Time Farm (2026): Token $SECOND & Chrono.tech | Airdroplyx",
+    "description": "Cách nhận $SECOND mỗi 4 giờ trên bot Telegram Time Farm của Chrono.tech, giải đố Oracle of Time và gửi staking sinh lãi.",
+    "h1": "Hướng dẫn Airdrop Telegram Time Farm ($SECOND) & Staking",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Khai thác Token $SECOND",
+    "costLabel": "Miễn phí ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Phút/Ngày",
+    "overviewHeading": "Time Farm là gì?",
+    "overview": "Time Farm là ứng dụng mini Telegram chính thức do công ty Web3 Chrono.tech phát triển. Người dùng kích hoạt đồng hồ 4 giờ để thu hoạch $SECOND và gửi vào kho staking trong ứng dụng.",
+    "tokenomicsHeading": "Tokenomics $SECOND",
+    "tokenomics": "Token $SECOND tích lũy dự kiến được quy đổi thành tài sản giao dịch được và mang lại quyền lợi trong hệ sinh thái Chrono.tech và LaborX.",
+    "stepsHeading": "Các bước tham gia",
+    "steps": [
+      "Mở bot chính thức Time Farm trên Telegram (t.me/TimeFarmCryptoBot).",
+      "Nhấn Start để kích hoạt đồng hồ khai thác $SECOND chu kỳ 4 giờ.",
+      "Quay lại mỗi 4 giờ để nhận token và khởi động lại đồng hồ.",
+      "Trả lời câu hỏi Oracle of Time mỗi ngày để nhận ngay 100.000 token thưởng.",
+      "Gửi token vào staking vault và liên kết ví Tonkeeper trong phần hồ sơ."
+    ],
+    "strategyHeading": "Chiến lược tối đa hóa $SECOND",
+    "strategy": "Duy trì chu kỳ 4 giờ đều đặn, không bỏ lỡ câu hỏi Oracle of Time hàng ngày và nâng cấp cấp độ đồng hồ để tăng tốc độ đào.",
+    "sybilHeading": "Bảo mật & Chống Sybil",
+    "sybilSafety": "Chrono.tech kiểm tra IP, tuổi đời ví và câu hỏi kiến thức hàng ngày nhằm ngăn chặn bot tự động.",
+    "faqHeading": "Câu hỏi thường gặp",
+    "faqs": [
+      {
+        "q": "Ai phát triển Time Farm?",
+        "a": "Công ty công nghệ tài chính Web3 Chrono.tech."
+      },
+      {
+        "q": "Bao lâu cần vào nhận thưởng?",
+        "a": "Mỗi 4 giờ một lần trước khi bộ đếm tạm dừng."
+      },
+      {
+        "q": "Oracle of Time thưởng bao nhiêu?",
+        "a": "100.000 token $SECOND mỗi ngày nếu trả lời đúng."
+      }
+    ],
+    "ctaText": "Mở Time Farm",
+    "englishVersionLabel": "Bản tiếng Anh"
+  },
+  {
+    "id": "time-farm",
+    "slug": "es",
+    "lang": "es",
+    "flag": "🇪🇸",
+    "homeLabel": "Inicio",
+    "hubLabel": "Airdrops de Telegram",
+    "hubHref": "/es/airdrops-telegram/",
+    "title": "Guía Airdrop Time Farm (2026): Token $SECOND y Chrono.tech | Airdroplyx",
+    "description": "Cómo minar $SECOND cada 4 horas en Time Farm de Chrono.tech para Telegram, resolver el Oracle of Time y hacer staking.",
+    "h1": "Guía del Airdrop Time Farm ($SECOND) y Staking en Telegram",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Cosecha de Tokens $SECOND",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Min/Día",
+    "overviewHeading": "¿Qué es Time Farm?",
+    "overview": "Time Farm es la mini-app oficial de Telegram desarrollada por Chrono.tech. Permite activar un reloj de 4 horas para recolectar tokens $SECOND y depositarlos en bóvedas de staking integradas.",
+    "tokenomicsHeading": "Tokenomics de $SECOND",
+    "tokenomics": "Los tokens $SECOND acumulados están diseñados para convertirse en activos negociables y beneficios dentro del ecosistema Chrono.tech y LaborX.",
+    "stepsHeading": "Guía paso a paso",
+    "steps": [
+      "Inicia el bot oficial de Time Farm en Telegram (t.me/TimeFarmCryptoBot).",
+      "Pulsa Start para activar el temporizador de 4 horas y comenzar a generar $SECOND.",
+      "Vuelve cada 4 horas para reclamar tu saldo y reiniciar el reloj.",
+      "Resuelve la pregunta diaria Oracle of Time para ganar 100.000 tokens al instante.",
+      "Deposita tus tokens en staking y conecta tu billetera Tonkeeper en el perfil."
+    ],
+    "strategyHeading": "Estrategia para maximizar $SECOND",
+    "strategy": "Reclama sin falta cada 4 horas, responde el acertijo diario Oracle of Time y mejora el nivel de tu reloj para acelerar la cosecha.",
+    "sybilHeading": "Seguridad y Anti-Sybil",
+    "sybilSafety": "Chrono.tech utiliza controles de IP, antigüedad de billetera y preguntas diarias para bloquear granjas de bots.",
+    "faqHeading": "Preguntas Frecuentes",
+    "faqs": [
+      {
+        "q": "¿Quién creó Time Farm?",
+        "a": "La empresa fintech Web3 Chrono.tech."
+      },
+      {
+        "q": "¿Cada cuánto hay que reclamar?",
+        "a": "Cada 4 horas antes de que el reloj se detenga."
+      },
+      {
+        "q": "¿Qué da el Oracle of Time?",
+        "a": "100.000 tokens $SECOND adicionales por respuesta correcta."
+      }
+    ],
+    "ctaText": "Abrir Time Farm",
+    "englishVersionLabel": "Versión en inglés"
+  },
+  {
+    "id": "time-farm",
+    "slug": "pt",
+    "lang": "pt",
+    "flag": "🇧🇷",
+    "homeLabel": "Início",
+    "hubLabel": "Airdrops Telegram",
+    "hubHref": "/pt/airdrops-telegram/",
+    "title": "Guia Airdrop Time Farm (2026): Token $SECOND e Chrono.tech | Airdroplyx",
+    "description": "Como coletar tokens $SECOND a cada 4 horas no bot Time Farm da Chrono.tech no Telegram, responder ao Oracle of Time e fazer staking.",
+    "h1": "Guia do Airdrop Time Farm ($SECOND) e Staking no Telegram",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Colheita de Tokens $SECOND",
+    "costLabel": "Grátis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Min/Dia",
+    "overviewHeading": "O que é o Time Farm?",
+    "overview": "Time Farm é um mini-app oficial do Telegram desenvolvido pela empresa Web3 Chrono.tech. Basta ativar um cronômetro de 4 horas para acumular $SECOND e colocá-los em staking.",
+    "tokenomicsHeading": "Tokenomics do $SECOND",
+    "tokenomics": "Os tokens $SECOND acumulados serão convertidos em ativos negociáveis e benefícios dentro do ecossistema Chrono.tech e LaborX.",
+    "stepsHeading": "Passo a passo",
+    "steps": [
+      "Abra o bot oficial Time Farm no Telegram (t.me/TimeFarmCryptoBot).",
+      "Toque em Start para iniciar o relógio de 4 horas e colher $SECOND.",
+      "Retorne a cada 4 horas para resgatar o saldo e reiniciar o cronômetro.",
+      "Responda à pergunta diária Oracle of Time para ganhar 100.000 tokens na hora.",
+      "Deposite os tokens nos cofres de staking e conecte sua carteira Tonkeeper no perfil."
+    ],
+    "strategyHeading": "Estratégia para maximizar $SECOND",
+    "strategy": "Mantenha o ciclo de 4 horas ativo, acerte o Oracle of Time diariamente e melhore o nível do seu relógio para acelerar o rendimento.",
+    "sybilHeading": "Segurança e Anti-Sybil",
+    "sybilSafety": "A Chrono.tech verifica integridade de IP, histórico de carteira e perguntas diárias para impedir scripts automatizados.",
+    "faqHeading": "Perguntas Frequentes",
+    "faqs": [
+      {
+        "q": "Quem criou o Time Farm?",
+        "a": "A empresa de tecnologia Web3 Chrono.tech."
+      },
+      {
+        "q": "Com que frequência devo resgatar?",
+        "a": "A cada 4 horas antes que o relógio pause."
+      },
+      {
+        "q": "O que é o Oracle of Time?",
+        "a": "Um quiz diário que paga 100.000 tokens $SECOND."
+      }
+    ],
+    "ctaText": "Abrir Time Farm",
+    "englishVersionLabel": "Versão em inglês"
+  },
+  {
+    "id": "time-farm",
+    "slug": "ko",
+    "lang": "ko",
+    "flag": "🇰🇷",
+    "homeLabel": "홈",
+    "hubLabel": "텔레그램 에어드랍",
+    "hubHref": "/ko/telegram-airdrops/",
+    "title": "Time Farm 에어드랍 가이드 (2026): $SECOND 토큰 & Chrono.tech | Airdroplyx",
+    "description": "Chrono.tech의 텔레그램 미니앱 Time Farm에서 4시간마다 $SECOND 토큰을 채굴하고 Oracle of Time 퀴즈 및 스테이킹으로 보상을 늘리는 방법.",
+    "h1": "Time Farm ($SECOND) 텔레그램 에어드랍 & 스테이킹 공략",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "$SECOND 토큰 수확",
+    "costLabel": "무료 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "하루 3분",
+    "overviewHeading": "Time Farm이란?",
+    "overview": "Time Farm은 Web3 핀테크 기업 Chrono.tech가 개발한 공식 텔레그램 미니앱입니다. 4시간 타이머를 작동해 무료로 $SECOND 토큰을 수확하고 앱 내 볼트에서 스테이킹할 수 있습니다.",
+    "tokenomicsHeading": "$SECOND 토크노믹스",
+    "tokenomics": "모은 $SECOND 토큰은 Chrono.tech와 LaborX 생태계 내에서 거래 가능한 암호화폐 자산 및 플랫폼 혜택으로 전환될 예정입니다.",
+    "stepsHeading": "단계별 참여 방법",
+    "steps": [
+      "공식 Time Farm 텔레그램 봇(t.me/TimeFarmCryptoBot)을 실행합니다.",
+      "Start를 눌러 4시간 $SECOND 수확 타이머를 시작합니다.",
+      "4시간마다 접속해 누적된 토큰을 클레임하고 타이머를 재시작합니다.",
+      "매일 Oracle of Time 퀴즈를 풀고 즉시 100,000 보너스 토큰을 획득합니다.",
+      "스테이킹 볼트에 토큰을 예치하고 프로필에서 Tonkeeper 지갑을 연결합니다."
+    ],
+    "strategyHeading": "$SECOND 수익 극대화 전략",
+    "strategy": "4시간 주기를 놓치지 않고 클레임하면서 매일 Oracle of Time 퀴즈로 10만 토큰을 확보해 복리 스테이킹에 활용하세요.",
+    "sybilHeading": "보안 및 안티 시빌 정책",
+    "sybilSafety": "Chrono.tech는 IP 무결성 검사, 지갑 생성 기간 확인 및 일일 퀴즈를 통해 자동화 봇을 차단합니다.",
+    "faqHeading": "자주 묻는 질문",
+    "faqs": [
+      {
+        "q": "Time Farm 제작사는 어디인가요?",
+        "a": "Web3 핀테크 기업 Chrono.tech입니다."
+      },
+      {
+        "q": "얼마나 자주 수확해야 하나요?",
+        "a": "타이머가 멈추기 전 4시간마다 한 번씩 클레임해야 합니다."
+      },
+      {
+        "q": "Oracle of Time 보상은 얼마인가요?",
+        "a": "정답을 맞히면 매일 100,000 $SECOND를 받습니다."
+      }
+    ],
+    "ctaText": "Time Farm 시작하기",
+    "englishVersionLabel": "영문 버전"
+  },
+  {
+    "id": "time-farm",
+    "slug": "ja",
+    "lang": "ja",
+    "flag": "🇯🇵",
+    "homeLabel": "ホーム",
+    "hubLabel": "Telegramエアドロップ",
+    "hubHref": "/ja/telegram-airdrops/",
+    "title": "Time Farm エアドロップ攻略 (2026): $SECOND & Chrono.tech | Airdroplyx",
+    "description": "Chrono.tech開発のTelegramミニアプリTime Farmで4時間ごとに$SECONDを獲得し、Oracle of Timeクイズとステーキングで増やす手順を解説。",
+    "h1": "Time Farm ($SECOND) Telegramエアドロップ & ステーキング攻略",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "$SECOND トークン獲得",
+    "costLabel": "無料 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "1日3分",
+    "overviewHeading": "Time Farmとは？",
+    "overview": "Time FarmはWeb3企業Chrono.techが提供する公式Telegramミニアプリです。4時間タイマーを回すだけで$SECONDトークンを収穫でき、アプリ内ボールトでのステーキングにも対応しています。",
+    "tokenomicsHeading": "$SECOND トケノミクス",
+    "tokenomics": "獲得した$SECONDトークンはChrono.techおよびLaborXエコシステム内で取引可能な暗号資産や特典へ交換できるよう設計されています。",
+    "stepsHeading": "参加ステップ",
+    "steps": [
+      "公式Time Farm Telegramボット（t.me/TimeFarmCryptoBot）を開きます。",
+      "Startをタップして4時間の$SECOND収穫タイマーを開始します。",
+      "4時間ごとに戻ってトークンをクレームし、タイマーを再スタートします。",
+      "毎日の「Oracle of Time」クイズに正解して100,000ボーナスを獲得します。",
+      "ステーキングボールトに預け入れ、プロフィールからTonkeeperウォレットを接続します。"
+    ],
+    "strategyHeading": "$SECOND獲得を最大化する戦略",
+    "strategy": "4時間ごとの回収を継続しつつ、毎日のOracle of Timeで10万トークンを獲得して複利ステーキングと時計アップグレードに回しましょう。",
+    "sybilHeading": "セキュリティ・シビル対策",
+    "sybilSafety": "Chrono.techはIPチェック、ウォレット履歴、日次クイズを用いて自動化スクリプトを排除しています。",
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "Time Farmの開発元は？",
+        "a": "Web3フィンテック企業のChrono.techです。"
+      },
+      {
+        "q": "回収の頻度は？",
+        "a": "タイマーが止まる4時間ごとに行います。"
+      },
+      {
+        "q": "Oracle of Timeとは？",
+        "a": "正解すると100,000 $SECONDがもらえる日替わりクイズです。"
+      }
+    ],
+    "ctaText": "Time Farmを開く",
+    "englishVersionLabel": "英語版"
+  },
+  {
+    "id": "time-farm",
+    "slug": "ar",
+    "lang": "ar",
+    "flag": "🇸🇦",
+    "homeLabel": "الرئيسية",
+    "hubLabel": "إيردروبات تيليجرام",
+    "hubHref": "/ar/telegram-airdrops/",
+    "title": "دليل إيردروب Time Farm (2026): عملة $SECOND وChrono.tech | Airdroplyx",
+    "description": "كيفية تعدين عملة $SECOND كل 4 ساعات في تطبيق Time Farm على تيليجرام من Chrono.tech وحل سؤال Oracle of Time اليومي.",
+    "h1": "دليل إيردروب Time Farm ($SECOND) والتخزين على تيليجرام",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "حصاد عملات $SECOND",
+    "costLabel": "مجاني ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 دقائق يومياً",
+    "overviewHeading": "ما هو Time Farm؟",
+    "overview": "Time Farm هو تطبيق تيليجرام مصغر رسمي طورته شركة التقنية المالية Chrono.tech. يتيح للمستخدمين تفعيل مؤقت كل 4 ساعات لجمع عملات $SECOND وتخزينها داخل التطبيق.",
+    "tokenomicsHeading": "اقتصاديات عملة $SECOND",
+    "tokenomics": "صُممت عملات $SECOND المتراكمة لتتحول إلى أصول قابلة للتداول ومزايا حصرية داخل منظومة Chrono.tech وLaborX.",
+    "stepsHeading": "خطوات المشاركة",
+    "steps": [
+      "افتح بوت Time Farm الرسمي على تيليجرام (t.me/TimeFarmCryptoBot).",
+      "اضغط Start لتفعيل مؤقت الحصاد لمدة 4 ساعات وبدء جمع $SECOND.",
+      "ارجع كل 4 ساعات للمطالبة بالرصيد وإعادة تشغيل المؤقت.",
+      "أجب عن سؤال Oracle of Time اليومي لربح 100,000 عملة فورية.",
+      "أودع العملات في خزائن التخزين واربط محفظة Tonkeeper في الملف الشخصي."
+    ],
+    "strategyHeading": "استراتيجية تعظيم أرباح $SECOND",
+    "strategy": "التزم بالمطالبة كل 4 ساعات، ولا تفوت سؤال Oracle of Time اليومي، وأعد استثمار العملات في التخزين التراكمي.",
+    "sybilHeading": "الأمان ومكافحة Sybil",
+    "sybilSafety": "تطبق Chrono.tech فحص عنوان IP وعمر المحفظة والأسئلة المعرفية اليومية لمنع البوتات الآلية.",
+    "faqHeading": "الأسئلة الشائعة",
+    "faqs": [
+      {
+        "q": "من طور تطبيق Time Farm؟",
+        "a": "شركة Chrono.tech المتخصصة في حلول الويب 3."
+      },
+      {
+        "q": "كل كم ساعة يجب المطالبة؟",
+        "a": "كل 4 ساعات قبل توقف المؤقت."
+      },
+      {
+        "q": "ما جائزة Oracle of Time؟",
+        "a": "100,000 عملة $SECOND يومياً عند الإجابة الصحيحة."
+      }
+    ],
+    "ctaText": "ابدأ Time Farm",
+    "englishVersionLabel": "النسخة الإنجليزية"
+  },
+  {
+    "id": "time-farm",
+    "slug": "de",
+    "lang": "de",
+    "flag": "🇩🇪",
+    "homeLabel": "Startseite",
+    "hubLabel": "Telegram-Airdrops",
+    "hubHref": "/de/telegram-airdrops/",
+    "title": "Time Farm Airdrop-Guide (2026): $SECOND Token & Chrono.tech | Airdroplyx",
+    "description": "Alle 4 Stunden $SECOND Token im Telegram-Bot Time Farm von Chrono.tech einsammeln, Oracle of Time lösen und Staking nutzen.",
+    "h1": "Time Farm ($SECOND) Telegram-Airdrop & Staking Guide",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "$SECOND Token-Ernte",
+    "costLabel": "Kostenlos ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Min/Tag",
+    "overviewHeading": "Was ist Time Farm?",
+    "overview": "Time Farm ist die offizielle Telegram-Mini-App des Web3-Unternehmens Chrono.tech. Nutzer starten einen 4-Stunden-Timer, um $SECOND-Token zu sammeln und direkt in In-App-Vaults zu staken.",
+    "tokenomicsHeading": "$SECOND Tokenomics",
+    "tokenomics": "Gesammelte $SECOND-Token sollen in handelbare Krypto-Assets und Vorteile innerhalb des Chrono.tech- und LaborX-Ökosystems umgewandelt werden.",
+    "stepsHeading": "Schritt-für-Schritt-Anleitung",
+    "steps": [
+      "Starte den offiziellen Time Farm Telegram-Bot (t.me/TimeFarmCryptoBot).",
+      "Tippe auf Start, um die 4-Stunden-Uhr für $SECOND zu aktivieren.",
+      "Kehre alle 4 Stunden zurück, beanspruche deine Token und starte die Uhr neu.",
+      "Beantworte die tägliche Frage „Oracle of Time“ für 100.000 Bonus-Token.",
+      "Lege deine Token in die Staking-Vaults und verbinde deine Tonkeeper-Wallet im Profil."
+    ],
+    "strategyHeading": "Strategie für maximale $SECOND-Ausbeute",
+    "strategy": "Halte den 4-Stunden-Rhythmus ein, nimm täglich die 100.000 Token aus dem Oracle of Time mit und nutze Zinseszins im Staking.",
+    "sybilHeading": "Sicherheit & Anti-Sybil-Schutz",
+    "sybilSafety": "Chrono.tech schützt das System durch IP-Prüfungen, Wallet-Altersanalyse und tägliche Wissensfragen vor Bots.",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Wer steckt hinter Time Farm?",
+        "a": "Das etablierte Web3-Fintech-Unternehmen Chrono.tech."
+      },
+      {
+        "q": "Wie oft muss ich claimen?",
+        "a": "Alle 4 Stunden, bevor der Timer pausiert."
+      },
+      {
+        "q": "Was bringt das Oracle of Time?",
+        "a": "Bei richtiger Antwort sofort 100.000 $SECOND-Token."
+      }
+    ],
+    "ctaText": "Time Farm starten",
+    "englishVersionLabel": "Englische Version"
+  },
+  {
+    "id": "time-farm",
+    "slug": "fr",
+    "lang": "fr",
+    "flag": "🇫🇷",
+    "homeLabel": "Accueil",
+    "hubLabel": "Airdrops Telegram",
+    "hubHref": "/fr/airdrops-telegram/",
+    "title": "Guide Airdrop Time Farm (2026) : Jeton $SECOND & Chrono.tech | Airdroplyx",
+    "description": "Comment récolter des jetons $SECOND toutes les 4 heures sur Time Farm (Chrono.tech) sur Telegram, réussir Oracle of Time et staker.",
+    "h1": "Guide de l’Airdrop Telegram Time Farm ($SECOND) & Staking",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Récolte de jetons $SECOND",
+    "costLabel": "Gratuit ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Min/Jour",
+    "overviewHeading": "Qu’est-ce que Time Farm ?",
+    "overview": "Time Farm est la mini-app Telegram officielle développée par l’entreprise Web3 Chrono.tech. Il suffit d’activer un minuteur de 4 heures pour collecter des jetons $SECOND et les placer en staking.",
+    "tokenomicsHeading": "Tokenomics de $SECOND",
+    "tokenomics": "Les jetons $SECOND accumulés sont prévus pour être convertis en actifs échangeables et en avantages au sein de l’écosystème Chrono.tech et LaborX.",
+    "stepsHeading": "Étapes de participation",
+    "steps": [
+      "Lancez le bot officiel Time Farm sur Telegram (t.me/TimeFarmCryptoBot).",
+      "Appuyez sur Start pour activer l’horloge de 4 heures et miner $SECOND.",
+      "Revenez toutes les 4 heures pour réclamer vos jetons et relancer le minuteur.",
+      "Répondez à la question quotidienne Oracle of Time pour gagner 100 000 jetons.",
+      "Déposez vos jetons dans les coffres de staking et liez votre portefeuille Tonkeeper."
+    ],
+    "strategyHeading": "Stratégie pour maximiser $SECOND",
+    "strategy": "Ne manquez pas les cycles de 4 heures, répondez chaque jour à Oracle of Time et réinvestissez vos gains en staking.",
+    "sybilHeading": "Sécurité et Protection Anti-Sybil",
+    "sybilSafety": "Chrono.tech utilise des contrôles d’IP, l’ancienneté des portefeuilles et des quiz quotidiens pour bloquer les bots.",
+    "faqHeading": "Questions Fréquentes",
+    "faqs": [
+      {
+        "q": "Qui a créé Time Farm ?",
+        "a": "La société fintech Web3 Chrono.tech."
+      },
+      {
+        "q": "À quelle fréquence faut-il réclamer ?",
+        "a": "Toutes les 4 heures avant la mise en pause du compteur."
+      },
+      {
+        "q": "Que rapporte Oracle of Time ?",
+        "a": "100 000 jetons $SECOND bonus par bonne réponse."
+      }
+    ],
+    "ctaText": "Lancer Time Farm",
+    "englishVersionLabel": "Version anglaise"
+  },
+  {
+    "id": "time-farm",
+    "slug": "uk",
+    "lang": "uk",
+    "flag": "🇺🇦",
+    "homeLabel": "Головна",
+    "hubLabel": "Telegram Аірдропи",
+    "hubHref": "/uk/telegram-airdrops/",
+    "title": "Гайд по аірдропу Time Farm (2026): токен $SECOND від Chrono.tech | Airdroplyx",
+    "description": "Як збирати $SECOND кожні 4 години в Telegram-боті Time Farm, відповідати на Oracle of Time та заробляти на стейкінгу.",
+    "h1": "Аірдроп Time Farm ($SECOND): гайд по фармінгу та стейкінгу",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Фармінг токенів $SECOND",
+    "costLabel": "Безкоштовно ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 хв/день",
+    "overviewHeading": "Що таке Time Farm?",
+    "overview": "Time Farm — офіційний Telegram міні-додаток від Web3-компанії Chrono.tech. Користувачі запускають 4-годинний таймер для збору $SECOND та можуть стейкати їх усередині бота.",
+    "tokenomicsHeading": "Токеноміка $SECOND",
+    "tokenomics": "Накопичені токени $SECOND призначені для конвертації у ліквідні криптоактиви та бонуси в екосистемі Chrono.tech і LaborX.",
+    "stepsHeading": "Покрокова інструкція",
+    "steps": [
+      "Запустіть офіційного бота Time Farm у Telegram (t.me/TimeFarmCryptoBot).",
+      "Натисніть Start, щоб активувати 4-годинний таймер видобутку $SECOND.",
+      "Повертайтеся кожні 4 години, забирайте токени та перезапускайте таймер.",
+      "Вирішуйте щоденне питання Oracle of Time для отримання 100 000 бонусних токенів.",
+      "Розміщуйте токени у стейкінгу та підключіть гаманець Tonkeeper у профілі."
+    ],
+    "strategyHeading": "Стратегія максимізації $SECOND",
+    "strategy": "Перезапускайте таймер кожні 4 години, щодня проходьте квіз Oracle of Time та відправляйте токени у стейкінг.",
+    "sybilHeading": "Безпека та анти-сибіл захист",
+    "sybilSafety": "Chrono.tech перевіряє IP-адреси, вік гаманців та щоденні відповіді на квіз для захисту від ботів.",
+    "faqHeading": "Часті запитання",
+    "faqs": [
+      {
+        "q": "Хто створив Time Farm?",
+        "a": "Web3-фінтех компанія Chrono.tech."
+      },
+      {
+        "q": "Як часто потрібно збирати токени?",
+        "a": "Кожні 4 години до зупинки таймера."
+      },
+      {
+        "q": "Що дає Oracle of Time?",
+        "a": "100 000 токенів $SECOND за правильну відповідь."
+      }
+    ],
+    "ctaText": "Відкрити Time Farm",
+    "englishVersionLabel": "Англійська версія"
+  },
+  {
+    "id": "time-farm",
+    "slug": "zh",
+    "lang": "zh-CN",
+    "flag": "🇨🇳",
+    "homeLabel": "首页",
+    "hubLabel": "Telegram 空投",
+    "hubHref": "/zh/telegram-airdrops/",
+    "title": "Time Farm 空投指南 (2026)：$SECOND 代币与 Chrono.tech | Airdroplyx",
+    "description": "由 Chrono.tech 打造的 Telegram 小程序 Time Farm 教程：每 4 小时领取 $SECOND、每日时间神谕问答与质押生息。",
+    "h1": "Time Farm ($SECOND) Telegram 空投与质押攻略",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "$SECOND 代币收获",
+    "costLabel": "免费 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "每天 3 分钟",
+    "overviewHeading": "什么是 Time Farm？",
+    "overview": "Time Farm 是知名 Web3 科技公司 Chrono.tech 推出的官方 Telegram 小程序。用户只需启动 4 小时计时器即可免费收集 $SECOND 代币，并可在应用内金库质押生息。",
+    "tokenomicsHeading": "$SECOND 代币经济学",
+    "tokenomics": "累计的 $SECOND 代币计划转换为可交易加密资产，并用于解锁 Chrono.tech 与 LaborX 生态系统的专属权益。",
+    "stepsHeading": "参与步骤",
+    "steps": [
+      "打开官方 Time Farm Telegram 机器人（t.me/TimeFarmCryptoBot）。",
+      "点击 Start 启动 4 小时计时器，开始积累 $SECOND 代币。",
+      "每 4 小时返回领取余额并重新启动计时器。",
+      "回答每日“Oracle of Time”问答，立即赢取 100,000 奖励代币。",
+      "将代币存入质押金库，并在个人资料中绑定 Tonkeeper 钱包。"
+    ],
+    "strategyHeading": "最大化 $SECOND 收益策略",
+    "strategy": "保持每 4 小时稳定领取，坚持完成每日 10 万代币的问答任务，并将所得代币存入质押池享受复利收益。",
+    "sybilHeading": "安全与反女巫机制",
+    "sybilSafety": "Chrono.tech 通过 IP 完整性检查、钱包账龄验证及每日知识问答防止脚本刷号。",
+    "faqHeading": "常见问题",
+    "faqs": [
+      {
+        "q": "Time Farm 是谁开发的？",
+        "a": "由合规 Web3 金融科技公司 Chrono.tech 开发。"
+      },
+      {
+        "q": "多久需要领取一次？",
+        "a": "每 4 小时领取一次，否则计时器会暂停。"
+      },
+      {
+        "q": "Oracle of Time 奖励多少？",
+        "a": "答对每日问题可获得 100,000 枚 $SECOND。"
+      }
+    ],
+    "ctaText": "启动 Time Farm",
+    "englishVersionLabel": "英文版本"
+  },
+  {
+    "id": "time-farm",
+    "slug": "hi",
+    "lang": "hi",
+    "flag": "🇮🇳",
+    "homeLabel": "होम",
+    "hubLabel": "Telegram एयरड्रॉप",
+    "hubHref": "/hi/telegram-airdrops/",
+    "title": "Time Farm एयरड्रॉप गाइड (2026): $SECOND टोकन और Chrono.tech | Airdroplyx",
+    "description": "Chrono.tech के Telegram बॉट Time Farm से हर 4 घंटे में $SECOND टोकन क्लेम करने, Oracle of Time क्विज़ और स्टेकिंग की पूरी गाइड।",
+    "h1": "Time Farm ($SECOND) Telegram एयरड्रॉप और स्टेकिंग गाइड",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "$SECOND टोकन हार्वेस्ट",
+    "costLabel": "मुफ़्त ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 मिनट/दिन",
+    "overviewHeading": "Time Farm क्या है?",
+    "overview": "Time Farm, Web3 फिनटेक कंपनी Chrono.tech द्वारा बनाया गया आधिकारिक Telegram मिनी-ऐप है। इसमें यूज़र्स 4-घंटे का टाइमर चलाकर मुफ़्त $SECOND टोकन कमाते हैं और ऐप में स्टेक कर सकते हैं।",
+    "tokenomicsHeading": "$SECOND टोकनॉमिक्स",
+    "tokenomics": "इकट्ठा किए गए $SECOND टोकन आगे चलकर ट्रेड होने योग्य क्रिप्टो एसेट और Chrono.tech व LaborX इकोसिस्टम के लाभों में बदले जाएंगे।",
+    "stepsHeading": "शामिल होने के चरण",
+    "steps": [
+      "आधिकारिक Time Farm Telegram बॉट (t.me/TimeFarmCryptoBot) खोलें।",
+      "4 घंटे की घड़ी शुरू करने के लिए Start पर टैप करें।",
+      "हर 4 घंटे में वापस आकर टोकन क्लेम करें और टाइमर रीस्टार्ट करें।",
+      "रोज़ाना \"Oracle of Time\" सवाल हल करके 1,00,000 बोनस टोकन जीतें।",
+      "टोकन को स्टेकिंग वॉल्ट में जमा करें और प्रोफ़ाइल में Tonkeeper वॉलेट जोड़ें।"
+    ],
+    "strategyHeading": "$SECOND कमाई बढ़ाने की रणनीति",
+    "strategy": "हर 4 घंटे का क्लेम समय पर करें, डेली Oracle of Time से 1 लाख टोकन लें और कंपाउंडिंग के लिए स्टेकिंग वॉल्ट में लगाएं।",
+    "sybilHeading": "सुरक्षा और एंटी-सिबिल नियम",
+    "sybilSafety": "Chrono.tech ऑटोमेटेड बॉट्स को रोकने के लिए IP जांच, वॉलेट आयु और डेली नॉलेज सवालों का उपयोग करता है।",
+    "faqHeading": "अक्सर पूछे जाने वाले प्रश्न",
+    "faqs": [
+      {
+        "q": "Time Farm किसने बनाया है?",
+        "a": "Web3 फिनटेक कंपनी Chrono.tech ने।"
+      },
+      {
+        "q": "कितनी बार क्लेम करना होता है?",
+        "a": "टाइमर रुकने से पहले हर 4 घंटे में।"
+      },
+      {
+        "q": "Oracle of Time से क्या मिलता है?",
+        "a": "सही उत्तर पर तुरंत 1,00,000 $SECOND टोकन।"
+      }
+    ],
+    "ctaText": "Time Farm खोलें",
+    "englishVersionLabel": "अंग्रेज़ी संस्करण"
+  },
+  {
+    "id": "time-farm",
+    "slug": "it",
+    "lang": "it",
+    "flag": "🇮🇹",
+    "homeLabel": "Home",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/it/airdrop-telegram/",
+    "title": "Guida Airdrop Time Farm (2026): Token $SECOND & Chrono.tech | Airdroplyx",
+    "description": "Come raccogliere token $SECOND ogni 4 ore su Time Farm di Chrono.tech su Telegram, risolvere Oracle of Time e fare staking.",
+    "h1": "Guida Airdrop Telegram Time Farm ($SECOND) & Staking",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Raccolta Token $SECOND",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Min/Giorno",
+    "overviewHeading": "Cos’è Time Farm?",
+    "overview": "Time Farm è la mini-app Telegram ufficiale sviluppata dall’azienda Web3 Chrono.tech. Avviando un timer di 4 ore è possibile raccogliere token $SECOND gratuiti e metterli in staking.",
+    "tokenomicsHeading": "Tokenomics di $SECOND",
+    "tokenomics": "I token $SECOND accumulati sono destinati alla conversione in asset scambiabili e vantaggi nell’ecosistema Chrono.tech e LaborX.",
+    "stepsHeading": "Guida passo dopo passo",
+    "steps": [
+      "Avvia il bot ufficiale Time Farm su Telegram (t.me/TimeFarmCryptoBot).",
+      "Tocca Start per avviare l’orologio di 4 ore e iniziare a raccogliere $SECOND.",
+      "Torna ogni 4 ore per riscattare il saldo e riavviare il timer.",
+      "Risolvi la domanda giornaliera Oracle of Time per ottenere 100.000 token bonus.",
+      "Deposita i token nei vault di staking e collega il wallet Tonkeeper nel profilo."
+    ],
+    "strategyHeading": "Strategia per massimizzare $SECOND",
+    "strategy": "Riscatta regolarmente ogni 4 ore, completa ogni giorno Oracle of Time e sfrutta lo staking composto.",
+    "sybilHeading": "Sicurezza e Anti-Sybil",
+    "sybilSafety": "Chrono.tech verifica integrità IP, anzianità dei wallet e quiz giornalieri per bloccare gli script automatici.",
+    "faqHeading": "Domande Frequenti",
+    "faqs": [
+      {
+        "q": "Chi ha creato Time Farm?",
+        "a": "La società fintech Web3 Chrono.tech."
+      },
+      {
+        "q": "Ogni quanto bisogna riscattare?",
+        "a": "Ogni 4 ore prima che il timer si fermi."
+      },
+      {
+        "q": "Cos’è Oracle of Time?",
+        "a": "Un quiz quotidiano che assegna 100.000 token $SECOND."
+      }
+    ],
+    "ctaText": "Apri Time Farm",
+    "englishVersionLabel": "Versione inglese"
+  },
+  {
+    "id": "time-farm",
+    "slug": "pl",
+    "lang": "pl",
+    "flag": "🇵🇱",
+    "homeLabel": "Strona główna",
+    "hubLabel": "Airdropy Telegram",
+    "hubHref": "/pl/airdrop-telegram/",
+    "title": "Poradnik Airdrop Time Farm (2026): Token $SECOND i Chrono.tech | Airdroplyx",
+    "description": "Jak zbierać tokeny $SECOND co 4 godziny w bocie Telegram Time Farm od Chrono.tech, rozwiązywać Oracle of Time i korzystać ze stakingu.",
+    "h1": "Poradnik Airdrop Telegram Time Farm ($SECOND) i Staking",
+    "badge": "Telegram • Chrono.tech • Staking",
+    "rewardLabel": "Wydobycie tokenów $SECOND",
+    "costLabel": "Darmowy ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "3 Min/Dzień",
+    "overviewHeading": "Czym jest Time Farm?",
+    "overview": "Time Farm to oficjalna mini-aplikacja Telegram stworzona przez firmę Web3 Chrono.tech. Użytkownicy uruchamiają 4-godzinny licznik, aby zbierać tokeny $SECOND i lokować je w stakingu.",
+    "tokenomicsHeading": "Tokenomia $SECOND",
+    "tokenomics": "Zebrane tokeny $SECOND mają zostać wymienione na zbywalne aktywa kryptowalutowe oraz korzyści w ekosystemie Chrono.tech i LaborX.",
+    "stepsHeading": "Instrukcja krok po kroku",
+    "steps": [
+      "Otwórz oficjalnego bota Time Farm na Telegramie (t.me/TimeFarmCryptoBot).",
+      "Naciśnij Start, aby uruchomić 4-godzinny zegar wydobycia $SECOND.",
+      "Wracaj co 4 godziny, aby odebrać tokeny i zrestartować licznik.",
+      "Odpowiedz na codzienne pytanie Oracle of Time i zgarnij 100 000 bonusowych tokenów.",
+      "Wpłać tokeny do skarbców stakingowych i podłącz portfel Tonkeeper w profilu."
+    ],
+    "strategyHeading": "Strategia maksymalizacji $SECOND",
+    "strategy": "Odbieraj nagrody co 4 godziny, codziennie rozwiązuj zagadkę Oracle of Time i reinwestuj tokeny w staking.",
+    "sybilHeading": "Bezpieczeństwo i Anti-Sybil",
+    "sybilSafety": "Chrono.tech stosuje weryfikację IP, wieku portfela oraz codzienne pytania wiedzy, aby wyeliminować boty.",
+    "faqHeading": "Najczęstsze Pytania",
+    "faqs": [
+      {
+        "q": "Kto stworzył Time Farm?",
+        "a": "Firma fintech Web3 Chrono.tech."
+      },
+      {
+        "q": "Jak często odbierać tokeny?",
+        "a": "Co 4 godziny przed zatrzymaniem licznika."
+      },
+      {
+        "q": "Co daje Oracle of Time?",
+        "a": "Natychmiastową nagrodę 100 000 tokenów $SECOND za poprawną odpowiedź."
+      }
+    ],
+    "ctaText": "Uruchom Time Farm",
+    "englishVersionLabel": "Wersja angielska"
+  },
+  // ================= TON STATION (16 LANGUAGES) =================,
+  {
+    "id": "ton-station",
+    "slug": "tr",
+    "lang": "tr",
+    "flag": "🇹🇷",
+    "homeLabel": "Ana Sayfa",
+    "hubLabel": "Telegram Airdropları",
+    "hubHref": "/tr/telegram-airdroplari/",
+    "title": "TON Station Airdrop Rehberi (2026): $SOON Token & GameFi Hub | Airdroplyx",
+    "description": "Sidus Heroes ve SuperVerse DAO ortaklığıyla kurulan Telegram oyun merkezi TON Station ile $SOON token kazanma rehberi.",
+    "h1": "TON Station ($SOON) Telegram GameFi Airdrop Rehberi",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "$SOON Token & Launchpad",
+    "costLabel": "Ücretsiz ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "Günde 5 Dk",
+    "overviewHeading": "TON Station Nedir?",
+    "overview": "TON Station; Sidus Heroes ve SuperVerse DAO iş birliğiyle Telegram içinde geliştirilen yeni nesil Web3 oyun dağıtım merkezi ve başlatıcısıdır. Oyuncular 8 saatte bir $SOON token toplar ve partner mini oyunları deneyimler.",
+    "tokenomicsHeading": "$SOON Tokenomisi",
+    "tokenomics": "$SOON tokenı TON Station platformunun ana yakıtıdır; launchpad ön satış biletleri, turnuva katılımları, oyun gelir paylaşımı ve DAO yönetişiminde kullanılır.",
+    "stepsHeading": "Adım Adım Katılım Rehberi",
+    "steps": [
+      "Resmi TON Station Telegram Botunu (t.me/tonstationgames_bot) açın.",
+      "Biriken $SOON tokenlarını toplamak için her 8 saatte bir \"Claim\" butonuna dokunun.",
+      "Games kataloğundaki öne çıkan mini oyunları oynayarak ekstra puan ve rozet kazanın.",
+      "Quests sekmesindeki görevleri tamamlayarak çarpan artırıcıları aktif edin.",
+      "Ayarlar bölümünden Tonkeeper veya MyTonWallet cüzdanınızı bağlayın."
+    ],
+    "strategyHeading": "$SOON Kazancını Maksimize Etme Stratejisi",
+    "strategy": "8 saatlik claim döngüsünü düzenli takip edin, günlük giriş serisini bozmadan VIP çarpanları açın ve partner oyun görevlerini tamamlayın.",
+    "sybilHeading": "Güvenlik ve Anti-Sybil Koruması",
+    "sybilSafety": "TON Station gerçek oyun içi etkileşimi izler ve çoklu bot hesapları elemek için non-custodial TON cüzdan doğrulaması gerektirir.",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "TON Station arkasında kimler var?",
+        "a": "Sidus Heroes, SuperVerse DAO ve TON Ventures destekli bir oyun ekosistemidir."
+      },
+      {
+        "q": "$SOON token ne işe yarar?",
+        "a": "Launchpad erişimi, oyun ödülleri ve ekosistem yönetişimi sağlar."
+      },
+      {
+        "q": "Hangi cüzdan bağlanmalı?",
+        "a": "TON ağı için Tonkeeper veya MyTonWallet kullanabilirsiniz."
+      }
+    ],
+    "ctaText": "TON Station'ı Başlat",
+    "englishVersionLabel": "İngilizce Sürüm"
+  },
+  {
+    "id": "ton-station",
+    "slug": "ru",
+    "lang": "ru",
+    "flag": "🇷🇺",
+    "homeLabel": "Главная",
+    "hubLabel": "Telegram Аирдропы",
+    "hubHref": "/ru/telegram-airdrops/",
+    "title": "Гайд по аирдропу TON Station (2026): токен $SOON и GameFi | Airdroplyx",
+    "description": "Как фармить $SOON каждые 8 часов в игровом хабе TON Station в Telegram при поддержке Sidus Heroes и SuperVerse DAO.",
+    "h1": "Аирдроп TON Station ($SOON): гайд по игровому хабу в Telegram",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Фарминг $SOON и Launchpad",
+    "costLabel": "Бесплатно ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 мин/день",
+    "overviewHeading": "Что такое TON Station?",
+    "overview": "TON Station — децентрализованная игровая платформа и лаунчер в Telegram, созданный в партнёрстве с Sidus Heroes и SuperVerse DAO. Игроки собирают токены $SOON каждые 8 часов и тестируют Web3-игры.",
+    "tokenomicsHeading": "Токеномика $SOON",
+    "tokenomics": "Токен $SOON обеспечивает доступ к пресейлам лаунчпада, турнирным наградам, распределению доходов от игр и управлению DAO.",
+    "stepsHeading": "Пошаговая инструкция",
+    "steps": [
+      "Откройте официального бота TON Station в Telegram (t.me/tonstationgames_bot).",
+      "Нажимайте Claim каждые 8 часов для сбора накопленных токенов $SOON.",
+      "Играйте в мини-игры из каталога Games для получения дополнительных очков и бейджей.",
+      "Выполняйте задания во вкладке Quests для увеличения множителей.",
+      "Подключите некастодиальный кошелёк Tonkeeper или MyTonWallet в настройках."
+    ],
+    "strategyHeading": "Стратегия максимизации $SOON",
+    "strategy": "Собирайте награду каждые 8 часов, поддерживайте ежедневную серию входов для VIP-бустеров и тестируйте игры партнёров.",
+    "sybilHeading": "Безопасность и анти-сибил защита",
+    "sybilSafety": "Платформа отслеживает реальную игровую активность и требует подключения кошелька Tonkeeper для отсева мультиаккаунтов.",
+    "faqHeading": "Частые вопросы",
+    "faqs": [
+      {
+        "q": "Кто партнёры TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO и TON Ventures."
+      },
+      {
+        "q": "Зачем нужен токен $SOON?",
+        "a": "Для участия в лаунчпаде, турнирах и получения игровых наград."
+      },
+      {
+        "q": "Какой кошелёк подключить?",
+        "a": "Tonkeeper или MyTonWallet в сети TON."
+      }
+    ],
+    "ctaText": "Запустить TON Station",
+    "englishVersionLabel": "Английская версия"
+  },
+  {
+    "id": "ton-station",
+    "slug": "id",
+    "lang": "id",
+    "flag": "🇮🇩",
+    "homeLabel": "Beranda",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/id/airdrop-telegram/",
+    "title": "Panduan Airdrop TON Station (2026): Token $SOON & GameFi | Airdroplyx",
+    "description": "Cara farm token $SOON setiap 8 jam di hub game Web3 TON Station di Telegram bersama Sidus Heroes dan SuperVerse DAO.",
+    "h1": "Panduan Airdrop Telegram TON Station ($SOON) & GameFi",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Farming $SOON & Launchpad",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Mnt/Hari",
+    "overviewHeading": "Apa Itu TON Station?",
+    "overview": "TON Station adalah hub dan launcher game Web3 di Telegram yang dibangun bersama Sidus Heroes dan SuperVerse DAO. Pengguna memanen token $SOON setiap 8 jam sambil mencoba berbagai mini-game.",
+    "tokenomicsHeading": "Tokenomics $SOON",
+    "tokenomics": "Token $SOON digunakan untuk tiket presale launchpad, taruhan turnamen game, pembagian hasil, dan tata kelola DAO.",
+    "stepsHeading": "Langkah Partisipasi",
+    "steps": [
+      "Buka bot resmi TON Station di Telegram (t.me/tonstationgames_bot).",
+      "Ketuk Claim setiap 8 jam untuk mengambil token $SOON yang terkumpul.",
+      "Mainkan mini-game di katalog Games untuk meraih poin dan lencana bonus.",
+      "Selesaikan misi di tab Quests untuk membuka pengganda poin.",
+      "Hubungkan dompet Tonkeeper atau MyTonWallet di menu pengaturan."
+    ],
+    "strategyHeading": "Strategi Maksimalkan $SOON",
+    "strategy": "Jangan lewatkan klaim tiap 8 jam, jaga streak login harian untuk booster VIP, dan selesaikan quest dari game mitra.",
+    "sybilHeading": "Keamanan & Anti-Sybil",
+    "sybilSafety": "TON Station melacak aktivitas bermain nyata dan mewajibkan koneksi dompet TON non-kustodial untuk memblokir bot.",
+    "faqHeading": "Pertanyaan Umum",
+    "faqs": [
+      {
+        "q": "Siapa mitra TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO, dan TON Ventures."
+      },
+      {
+        "q": "Apa kegunaan token $SOON?",
+        "a": "Akses launchpad game dan hadiah ekosistem."
+      },
+      {
+        "q": "Dompet apa yang dipakai?",
+        "a": "Tonkeeper atau MyTonWallet di jaringan TON."
+      }
+    ],
+    "ctaText": "Buka TON Station",
+    "englishVersionLabel": "Versi Inggris"
+  },
+  {
+    "id": "ton-station",
+    "slug": "vi",
+    "lang": "vi",
+    "flag": "🇻🇳",
+    "homeLabel": "Trang chủ",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/vi/airdrop-telegram/",
+    "title": "Hướng dẫn Airdrop TON Station (2026): Token $SOON & GameFi | Airdroplyx",
+    "description": "Cách săn token $SOON mỗi 8 giờ trên nền tảng game Web3 TON Station tại Telegram hợp tác cùng Sidus Heroes và SuperVerse DAO.",
+    "h1": "Hướng dẫn Airdrop Telegram TON Station ($SOON) & GameFi",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Khai thác $SOON & Launchpad",
+    "costLabel": "Miễn phí ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Phút/Ngày",
+    "overviewHeading": "TON Station là gì?",
+    "overview": "TON Station là trung tâm phân phối game Web3 trên Telegram hợp tác với Sidus Heroes và SuperVerse DAO. Người chơi thu hoạch token $SOON mỗi 8 giờ và trải nghiệm các mini-game mới.",
+    "tokenomicsHeading": "Tokenomics $SOON",
+    "tokenomics": "Token $SOON dùng cho vé presale launchpad, giải đấu game, chia sẻ doanh thu và quản trị DAO.",
+    "stepsHeading": "Các bước tham gia",
+    "steps": [
+      "Mở bot chính thức TON Station trên Telegram (t.me/tonstationgames_bot).",
+      "Nhấn Claim mỗi 8 giờ để thu hoạch token $SOON tích lũy.",
+      "Chơi các mini-game nổi bật trong mục Games để kiếm thêm điểm và huy hiệu.",
+      "Hoàn thành nhiệm vụ tại tab Quests để tăng hệ số nhân.",
+      "Liên kết ví Tonkeeper hoặc MyTonWallet trong phần cài đặt."
+    ],
+    "strategyHeading": "Chiến lược tối đa hóa $SOON",
+    "strategy": "Duy trì nhịp Claim mỗi 8 giờ, giữ chuỗi đăng nhập hàng ngày để mở khóa booster VIP và chơi thử game đối tác.",
+    "sybilHeading": "Bảo mật & Chống Sybil",
+    "sybilSafety": "TON Station theo dõi hoạt động chơi game thực tế và yêu cầu ví TON chính chủ để loại bỏ bot.",
+    "faqHeading": "Câu hỏi thường gặp",
+    "faqs": [
+      {
+        "q": "Đối tác của TON Station là ai?",
+        "a": "Sidus Heroes, SuperVerse DAO và TON Ventures."
+      },
+      {
+        "q": "Token $SOON dùng để làm gì?",
+        "a": "Mở quyền truy cập launchpad và nhận thưởng hệ sinh thái."
+      },
+      {
+        "q": "Nên kết nối ví nào?",
+        "a": "Tonkeeper hoặc MyTonWallet trên mạng TON."
+      }
+    ],
+    "ctaText": "Mở TON Station",
+    "englishVersionLabel": "Bản tiếng Anh"
+  },
+  {
+    "id": "ton-station",
+    "slug": "es",
+    "lang": "es",
+    "flag": "🇪🇸",
+    "homeLabel": "Inicio",
+    "hubLabel": "Airdrops de Telegram",
+    "hubHref": "/es/airdrops-telegram/",
+    "title": "Guía Airdrop TON Station (2026): Token $SOON y GameFi | Airdroplyx",
+    "description": "Cómo farmear tokens $SOON cada 8 horas en TON Station, el launcher de juegos Web3 en Telegram junto a Sidus Heroes y SuperVerse DAO.",
+    "h1": "Guía del Airdrop TON Station ($SOON) y GameFi en Telegram",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Farming de $SOON y Launchpad",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Día",
+    "overviewHeading": "¿Qué es TON Station?",
+    "overview": "TON Station es un hub de distribución de juegos Web3 en Telegram creado junto a Sidus Heroes y SuperVerse DAO. Los jugadores recolectan tokens $SOON cada 8 horas y prueban mini-juegos.",
+    "tokenomicsHeading": "Tokenomics de $SOON",
+    "tokenomics": "El token $SOON impulsa tickets de preventa en el launchpad, torneos, reparto de ingresos y gobernanza DAO.",
+    "stepsHeading": "Guía paso a paso",
+    "steps": [
+      "Abre el bot oficial de TON Station en Telegram (t.me/tonstationgames_bot).",
+      "Pulsa Claim cada 8 horas para recoger los tokens $SOON acumulados.",
+      "Explora el catálogo Games y juega mini-juegos destacados para sumar puntos extra.",
+      "Completa misiones en la pestaña Quests para activar multiplicadores.",
+      "Conecta tu billetera Tonkeeper o MyTonWallet en la configuración."
+    ],
+    "strategyHeading": "Estrategia para maximizar $SOON",
+    "strategy": "Reclama cada 8 horas, mantén tu racha de inicio de sesión diario para obtener boosters VIP y participa en juegos asociados.",
+    "sybilHeading": "Seguridad y Anti-Sybil",
+    "sybilSafety": "TON Station verifica la actividad real de juego y exige conexión de billetera TON no custodial para frenar bots.",
+    "faqHeading": "Preguntas Frecuentes",
+    "faqs": [
+      {
+        "q": "¿Quién respalda a TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO y TON Ventures."
+      },
+      {
+        "q": "¿Para qué sirve $SOON?",
+        "a": "Acceso al launchpad y recompensas dentro de los juegos."
+      },
+      {
+        "q": "¿Qué billetera conectar?",
+        "a": "Tonkeeper o MyTonWallet en la red TON."
+      }
+    ],
+    "ctaText": "Abrir TON Station",
+    "englishVersionLabel": "Versión en inglés"
+  },
+  {
+    "id": "ton-station",
+    "slug": "pt",
+    "lang": "pt",
+    "flag": "🇧🇷",
+    "homeLabel": "Início",
+    "hubLabel": "Airdrops Telegram",
+    "hubHref": "/pt/airdrops-telegram/",
+    "title": "Guia Airdrop TON Station (2026): Token $SOON e GameFi | Airdroplyx",
+    "description": "Aprenda a farmar $SOON a cada 8 horas no TON Station no Telegram, hub de jogos Web3 com Sidus Heroes e SuperVerse DAO.",
+    "h1": "Guia do Airdrop TON Station ($SOON) e GameFi no Telegram",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Farming de $SOON e Launchpad",
+    "costLabel": "Grátis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Dia",
+    "overviewHeading": "O que é a TON Station?",
+    "overview": "TON Station é um hub e launcher de jogos Web3 dentro do Telegram desenvolvido em parceria com Sidus Heroes e SuperVerse DAO. Os jogadores coletam $SOON a cada 8 horas.",
+    "tokenomicsHeading": "Tokenomics do $SOON",
+    "tokenomics": "O token $SOON dá acesso a pré-vendas do launchpad, torneios, divisão de receitas de jogos e governança DAO.",
+    "stepsHeading": "Passo a passo",
+    "steps": [
+      "Abra o bot oficial TON Station no Telegram (t.me/tonstationgames_bot).",
+      "Toque em Claim a cada 8 horas para coletar seus tokens $SOON.",
+      "Jogue os mini-games em destaque no catálogo Games para ganhar pontos bônus.",
+      "Conclua missões na aba Quests para desbloquear multiplicadores.",
+      "Conecte sua carteira Tonkeeper ou MyTonWallet nas configurações."
+    ],
+    "strategyHeading": "Estratégia para maximizar $SOON",
+    "strategy": "Resgate a cada 8 horas, mantenha o login diário consecutivo para liberar boosters VIP e teste os jogos parceiros.",
+    "sybilHeading": "Segurança e Anti-Sybil",
+    "sybilSafety": "A TON Station monitora o tempo real de jogo e exige carteira TON não custodial para barrar múltiplas contas automatizadas.",
+    "faqHeading": "Perguntas Frequentes",
+    "faqs": [
+      {
+        "q": "Quem apoia a TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO e TON Ventures."
+      },
+      {
+        "q": "Qual a utilidade do $SOON?",
+        "a": "Acesso a lançamentos GameFi e recompensas do ecossistema."
+      },
+      {
+        "q": "Qual carteira usar?",
+        "a": "Tonkeeper ou MyTonWallet na rede TON."
+      }
+    ],
+    "ctaText": "Abrir TON Station",
+    "englishVersionLabel": "Versão em inglês"
+  },
+  {
+    "id": "ton-station",
+    "slug": "ko",
+    "lang": "ko",
+    "flag": "🇰🇷",
+    "homeLabel": "홈",
+    "hubLabel": "텔레그램 에어드랍",
+    "hubHref": "/ko/telegram-airdrops/",
+    "title": "TON Station 에어드랍 가이드 (2026): $SOON 토큰 & GameFi 허브 | Airdroplyx",
+    "description": "Sidus Heroes와 SuperVerse DAO가 함께하는 텔레그램 게임 허브 TON Station에서 8시간마다 $SOON 토큰을 수확하는 방법.",
+    "h1": "TON Station ($SOON) 텔레그램 GameFi 에어드랍 공략",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "$SOON 파밍 & 런치패드",
+    "costLabel": "무료 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "하루 5분",
+    "overviewHeading": "TON Station이란?",
+    "overview": "TON Station은 Sidus Heroes 및 SuperVerse DAO와 협력해 텔레그램 내에 구축된 Web3 게임 런처입니다. 유저는 8시간마다 $SOON 토큰을 수확하고 다양한 미니게임을 즐길 수 있습니다.",
+    "tokenomicsHeading": "$SOON 토크노믹스",
+    "tokenomics": "$SOON 토큰은 런치패드 프리세일 티켓, 게임 토너먼트, 수익 공유 및 DAO 거버넌스의 핵심 유틸리티로 활용됩니다.",
+    "stepsHeading": "단계별 참여 방법",
+    "steps": [
+      "공식 TON Station 텔레그램 봇(t.me/tonstationgames_bot)을 실행합니다.",
+      "8시간마다 Claim을 눌러 누적된 $SOON 토큰을 수령합니다.",
+      "Games 카탈로그의 파트너 미니게임을 플레이해 추가 포인트와 배지를 얻습니다.",
+      "Quests 탭의 미션을 완료해 부스터 배율을 높입니다.",
+      "설정에서 Tonkeeper 또는 MyTonWallet 지갑을 연결합니다."
+    ],
+    "strategyHeading": "$SOON 수익 극대화 전략",
+    "strategy": "8시간 클레임 주기를 지키고 연속 출석 VIP 부스터를 유지하며 파트너 게임 퀘스트를 빠짐없이 클리어하세요.",
+    "sybilHeading": "보안 및 안티 시빌 정책",
+    "sybilSafety": "실제 게임 플레이 기록을 추적하고 비수탁형 TON 지갑 연동을 요구해 봇 계정을 걸러냅니다.",
+    "faqHeading": "자주 묻는 질문",
+    "faqs": [
+      {
+        "q": "TON Station 파트너는 누구인가요?",
+        "a": "Sidus Heroes, SuperVerse DAO, TON Ventures입니다."
+      },
+      {
+        "q": "$SOON 토큰의 용도는 무엇인가요?",
+        "a": "런치패드 참여권과 게임 생태계 보상에 사용됩니다."
+      },
+      {
+        "q": "어떤 지갑을 연결하나요?",
+        "a": "TON 네트워크의 Tonkeeper 또는 MyTonWallet을 지원합니다."
+      }
+    ],
+    "ctaText": "TON Station 시작하기",
+    "englishVersionLabel": "영문 버전"
+  },
+  {
+    "id": "ton-station",
+    "slug": "ja",
+    "lang": "ja",
+    "flag": "🇯🇵",
+    "homeLabel": "ホーム",
+    "hubLabel": "Telegramエアドロップ",
+    "hubHref": "/ja/telegram-airdrops/",
+    "title": "TON Station エアドロップ攻略 (2026): $SOON & GameFiハブ | Airdroplyx",
+    "description": "Sidus HeroesやSuperVerse DAOと提携したTelegramゲームハブTON Stationで8時間ごとに$SOONトークンを獲得する手順を解説。",
+    "h1": "TON Station ($SOON) Telegram GameFiエアドロップ攻略",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "$SOON獲得 & ローンチパッド",
+    "costLabel": "無料 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "1日5分",
+    "overviewHeading": "TON Stationとは？",
+    "overview": "TON StationはSidus HeroesおよびSuperVerse DAOと連携して構築されたTelegram内のWeb3ゲームランチャーです。8時間ごとに$SOONを収穫し、提携ミニゲームをプレイできます。",
+    "tokenomicsHeading": "$SOON トケノミクス",
+    "tokenomics": "$SOONはローンチパッドの優先参加権、トーナメント報酬、収益分配、DAOガバナンスに使われる基軸トークンです。",
+    "stepsHeading": "参加ステップ",
+    "steps": [
+      "公式TON Station Telegramボット（t.me/tonstationgames_bot）を開きます。",
+      "8時間ごとにClaimをタップして$SOONトークンを回収します。",
+      "Gamesカタログの注目ミニゲームを遊び、追加ポイントとバッジを獲得します。",
+      "Questsタブのミッションを完了してブースター倍率を上げます。",
+      "設定からTonkeeperまたはMyTonWalletを接続します。"
+    ],
+    "strategyHeading": "$SOON獲得を最大化する戦略",
+    "strategy": "8時間ごとのクレームを欠かさず行い、毎日のログイン継続でVIPブースターを解放しながら提携ゲームのクエストを進めましょう。",
+    "sybilHeading": "セキュリティ・シビル対策",
+    "sybilSafety": "実際のプレイ履歴を検証し、ノンカストディアルTONウォレットの連携によって複数アカウントのボットを排除します。",
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "TON Stationの提携先は？",
+        "a": "Sidus Heroes、SuperVerse DAO、TON Venturesです。"
+      },
+      {
+        "q": "$SOONの使い道は？",
+        "a": "ローンチパッド参加やゲーム内報酬に利用されます。"
+      },
+      {
+        "q": "どのウォレットを使いますか？",
+        "a": "TONネットワークのTonkeeperまたはMyTonWalletです。"
+      }
+    ],
+    "ctaText": "TON Stationを開く",
+    "englishVersionLabel": "英語版"
+  },
+  {
+    "id": "ton-station",
+    "slug": "ar",
+    "lang": "ar",
+    "flag": "🇸🇦",
+    "homeLabel": "الرئيسية",
+    "hubLabel": "إيردروبات تيليجرام",
+    "hubHref": "/ar/telegram-airdrops/",
+    "title": "دليل إيردروب TON Station (2026): عملة $SOON وGameFi | Airdroplyx",
+    "description": "كيفية جمع عملات $SOON كل 8 ساعات في منصة الألعاب TON Station على تيليجرام بالشراكة مع Sidus Heroes وSuperVerse DAO.",
+    "h1": "دليل إيردروب TON Station ($SOON) للألعاب على تيليجرام",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "تعدين $SOON ومنصة إطلاق",
+    "costLabel": "مجاني ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 دقائق يومياً",
+    "overviewHeading": "ما هي TON Station؟",
+    "overview": "TON Station هي منصة ألعاب ويب 3 متكاملة داخل تيليجرام طُورت بالتعاون مع Sidus Heroes وSuperVerse DAO. يحصد اللاعبون عملات $SOON كل 8 ساعات ويجربون ألعاباً مصغرة جديدة.",
+    "tokenomicsHeading": "اقتصاديات عملة $SOON",
+    "tokenomics": "تُستخدم عملة $SOON لتذاكر الإطلاق المسبق، والمنافسات، ومشاركة عوائد الألعاب، وحوكمة DAO.",
+    "stepsHeading": "خطوات المشاركة",
+    "steps": [
+      "افتح بوت TON Station الرسمي على تيليجرام (t.me/tonstationgames_bot).",
+      "اضغط Claim كل 8 ساعات لحصاد عملات $SOON المتراكمة.",
+      "تصفح قسم Games والعب الألعاب المميزة لكسب نقاط وشارات إضافية.",
+      "أكمل المهام في تبويب Quests لتفعيل مضاعفات الأرباح.",
+      "اربط محفظة Tonkeeper أو MyTonWallet من الإعدادات."
+    ],
+    "strategyHeading": "استراتيجية تعظيم أرباح $SOON",
+    "strategy": "التزم بالمطالبة كل 8 ساعات، وحافظ على تسجيل الدخول اليومي لفتح معززات VIP وإنجاز مهام الألعاب الشريكة.",
+    "sybilHeading": "الأمان ومكافحة Sybil",
+    "sybilSafety": "تتابع المنصة نشاط اللعب الفعلي وتطلب ربط محفظة TON غير وصائية لاستبعاد البوتات.",
+    "faqHeading": "الأسئلة الشائعة",
+    "faqs": [
+      {
+        "q": "من هم شركاء TON Station؟",
+        "a": "Sidus Heroes وSuperVerse DAO وTON Ventures."
+      },
+      {
+        "q": "ما فائدة عملة $SOON؟",
+        "a": "تمنح وصولاً لمنصة الإطلاق ومكافآت الألعاب."
+      },
+      {
+        "q": "ما المحفظة المدعومة؟",
+        "a": "Tonkeeper أو MyTonWallet على شبكة TON."
+      }
+    ],
+    "ctaText": "ابدأ TON Station",
+    "englishVersionLabel": "النسخة الإنجليزية"
+  },
+  {
+    "id": "ton-station",
+    "slug": "de",
+    "lang": "de",
+    "flag": "🇩🇪",
+    "homeLabel": "Startseite",
+    "hubLabel": "Telegram-Airdrops",
+    "hubHref": "/de/telegram-airdrops/",
+    "title": "TON Station Airdrop-Guide (2026): $SOON Token & GameFi | Airdroplyx",
+    "description": "So farmst du alle 8 Stunden $SOON Token im Telegram-Gaming-Hub TON Station von Sidus Heroes und SuperVerse DAO.",
+    "h1": "TON Station ($SOON) Telegram GameFi Airdrop-Guide",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "$SOON Farming & Launchpad",
+    "costLabel": "Kostenlos ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Tag",
+    "overviewHeading": "Was ist TON Station?",
+    "overview": "TON Station ist ein Web3-Gaming-Hub direkt in Telegram, entwickelt in Partnerschaft mit Sidus Heroes und SuperVerse DAO. Spieler ernten alle 8 Stunden $SOON-Token und testen Mini-Games.",
+    "tokenomicsHeading": "$SOON Tokenomics",
+    "tokenomics": "Der Token $SOON dient für Launchpad-Vorverkäufe, Turniereinsätze, Umsatzbeteiligungen und DAO-Governance.",
+    "stepsHeading": "Schritt-für-Schritt-Anleitung",
+    "steps": [
+      "Öffne den offiziellen TON Station Telegram-Bot (t.me/tonstationgames_bot).",
+      "Tippe alle 8 Stunden auf Claim, um gesammelte $SOON-Token abzuholen.",
+      "Spiele ausgewählte Mini-Games im Bereich Games für Zusatzpunkte und Badges.",
+      "Erfülle Aufgaben im Tab Quests für höhere Multiplikatoren.",
+      "Verbinde deine Tonkeeper- oder MyTonWallet-Wallet in den Einstellungen."
+    ],
+    "strategyHeading": "Strategie für maximale $SOON-Ausbeute",
+    "strategy": "Claim alle 8 Stunden konsequent, sichere dir durch tägliche Logins VIP-Booster und spiele Partner-Games für Bonus-Quests.",
+    "sybilHeading": "Sicherheit & Anti-Sybil-Schutz",
+    "sybilSafety": "TON Station prüft echte Spielaktivitäten und verlangt eine Non-Custodial-TON-Wallet gegen Multi-Account-Bots.",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Wer steht hinter TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO und TON Ventures."
+      },
+      {
+        "q": "Wofür wird $SOON genutzt?",
+        "a": "Launchpad-Zugang und Gaming-Belohnungen im Ökosystem."
+      },
+      {
+        "q": "Welche Wallet wird benötigt?",
+        "a": "Tonkeeper oder MyTonWallet im TON-Netzwerk."
+      }
+    ],
+    "ctaText": "TON Station starten",
+    "englishVersionLabel": "Englische Version"
+  },
+  {
+    "id": "ton-station",
+    "slug": "fr",
+    "lang": "fr",
+    "flag": "🇫🇷",
+    "homeLabel": "Accueil",
+    "hubLabel": "Airdrops Telegram",
+    "hubHref": "/fr/airdrops-telegram/",
+    "title": "Guide Airdrop TON Station (2026) : Jeton $SOON & GameFi | Airdroplyx",
+    "description": "Comment farmer $SOON toutes les 8 heures sur le hub gaming Telegram TON Station en partenariat avec Sidus Heroes et SuperVerse DAO.",
+    "h1": "Guide de l’Airdrop Telegram TON Station ($SOON) & GameFi",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Farming $SOON & Launchpad",
+    "costLabel": "Gratuit ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Jour",
+    "overviewHeading": "Qu’est-ce que TON Station ?",
+    "overview": "TON Station est un hub de jeux Web3 intégré à Telegram, conçu avec Sidus Heroes et SuperVerse DAO. Les joueurs récoltent des jetons $SOON toutes les 8 heures et testent des mini-jeux.",
+    "tokenomicsHeading": "Tokenomics de $SOON",
+    "tokenomics": "Le jeton $SOON donne accès aux préventes du launchpad, aux tournois, au partage de revenus et à la gouvernance DAO.",
+    "stepsHeading": "Étapes de participation",
+    "steps": [
+      "Ouvrez le bot officiel TON Station sur Telegram (t.me/tonstationgames_bot).",
+      "Appuyez sur Claim toutes les 8 heures pour récupérer vos jetons $SOON.",
+      "Testez les mini-jeux du catalogue Games pour obtenir des points bonus.",
+      "Complétez les missions dans l’onglet Quests pour activer les multiplicateurs.",
+      "Connectez votre portefeuille Tonkeeper ou MyTonWallet dans les paramètres."
+    ],
+    "strategyHeading": "Stratégie pour maximiser $SOON",
+    "strategy": "Réclamez toutes les 8 heures, maintenez votre série de connexions quotidiennes pour les boosters VIP et validez les quêtes des jeux partenaires.",
+    "sybilHeading": "Sécurité et Protection Anti-Sybil",
+    "sybilSafety": "TON Station suit l’activité réelle en jeu et exige un portefeuille TON non-custodial pour écarter les bots.",
+    "faqHeading": "Questions Fréquentes",
+    "faqs": [
+      {
+        "q": "Quels sont les partenaires de TON Station ?",
+        "a": "Sidus Heroes, SuperVerse DAO et TON Ventures."
+      },
+      {
+        "q": "À quoi sert le jeton $SOON ?",
+        "a": "Il ouvre l’accès au launchpad et aux récompenses gaming."
+      },
+      {
+        "q": "Quel portefeuille connecter ?",
+        "a": "Tonkeeper ou MyTonWallet sur le réseau TON."
+      }
+    ],
+    "ctaText": "Lancer TON Station",
+    "englishVersionLabel": "Version anglaise"
+  },
+  {
+    "id": "ton-station",
+    "slug": "uk",
+    "lang": "uk",
+    "flag": "🇺🇦",
+    "homeLabel": "Головна",
+    "hubLabel": "Telegram Аірдропи",
+    "hubHref": "/uk/telegram-airdrops/",
+    "title": "Гайд по аірдропу TON Station (2026): токен $SOON і GameFi | Airdroplyx",
+    "description": "Як фармити $SOON кожні 8 годин в ігровому хабі TON Station у Telegram разом із Sidus Heroes і SuperVerse DAO.",
+    "h1": "Аірдроп TON Station ($SOON): гайд по GameFi у Telegram",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Фармінг $SOON і Launchpad",
+    "costLabel": "Безкоштовно ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 хв/день",
+    "overviewHeading": "Що таке TON Station?",
+    "overview": "TON Station — Web3 ігровий хаб у Telegram, створений у партнерстві з Sidus Heroes та SuperVerse DAO. Гравці збирають токени $SOON кожні 8 годин і тестують міні-ігри.",
+    "tokenomicsHeading": "Токеноміка $SOON",
+    "tokenomics": "Токен $SOON забезпечує квитки на пресейли лаунчпада, участь у турнірах, розподіл прибутку від ігор та управління DAO.",
+    "stepsHeading": "Покрокова інструкція",
+    "steps": [
+      "Відкрийте офіційного бота TON Station у Telegram (t.me/tonstationgames_bot).",
+      "Натискайте Claim кожні 8 годин, щоб збирати накопичені $SOON.",
+      "Грайте в міні-ігри з каталогу Games для отримання бонусних балів та бейджів.",
+      "Виконуйте завдання у вкладці Quests для підвищення множників.",
+      "Підключіть гаманець Tonkeeper або MyTonWallet у налаштуваннях."
+    ],
+    "strategyHeading": "Стратегія максимізації $SOON",
+    "strategy": "Не пропускайте збір кожні 8 годин, підтримуйте щоденну серію входів для VIP-бустерів і виконуйте квести партнерських ігор.",
+    "sybilHeading": "Безпека та анти-сибіл захист",
+    "sybilSafety": "Платформа відстежує реальну ігрову активність і вимагає підключення гаманця TON для відсіву ботів.",
+    "faqHeading": "Часті запитання",
+    "faqs": [
+      {
+        "q": "Хто партнери TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO та TON Ventures."
+      },
+      {
+        "q": "Для чого потрібен токен $SOON?",
+        "a": "Доступ до лаунчпада та ігрових винагород."
+      },
+      {
+        "q": "Який гаманець підключити?",
+        "a": "Tonkeeper або MyTonWallet у мережі TON."
+      }
+    ],
+    "ctaText": "Відкрити TON Station",
+    "englishVersionLabel": "Англійська версія"
+  },
+  {
+    "id": "ton-station",
+    "slug": "zh",
+    "lang": "zh-CN",
+    "flag": "🇨🇳",
+    "homeLabel": "首页",
+    "hubLabel": "Telegram 空投",
+    "hubHref": "/zh/telegram-airdrops/",
+    "title": "TON Station 空投指南 (2026)：$SOON 代币与 GameFi 中心 | Airdroplyx",
+    "description": "由 Sidus Heroes 与 SuperVerse DAO 联合打造的 Telegram 游戏平台 TON Station 教程：每 8 小时领取 $SOON。",
+    "h1": "TON Station ($SOON) Telegram GameFi 空投攻略",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "$SOON 挖矿与 Launchpad",
+    "costLabel": "免费 ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "每天 5 分钟",
+    "overviewHeading": "什么是 TON Station？",
+    "overview": "TON Station 是由 Sidus Heroes 与 SuperVerse DAO 战略合作推出的 Telegram Web3 游戏分发中心。玩家可每 8 小时收获 $SOON 代币并体验各类小游戏。",
+    "tokenomicsHeading": "$SOON 代币经济学",
+    "tokenomics": "$SOON 代币用于 Launchpad 预售资格、游戏锦标赛质押、游戏收益分成以及 DAO 治理。",
+    "stepsHeading": "参与步骤",
+    "steps": [
+      "打开官方 TON Station Telegram 机器人（t.me/tonstationgames_bot）。",
+      "每 8 小时点击一次 Claim 收获累计的 $SOON 代币。",
+      "在 Games 目录体验精选小游戏，赢取额外积分和徽章。",
+      "完成 Quests 标签中的任务以激活收益倍率加成。",
+      "在设置中绑定 Tonkeeper 或 MyTonWallet 非托管钱包。"
+    ],
+    "strategyHeading": "最大化 $SOON 收益策略",
+    "strategy": "保持每 8 小时准时领取，维持每日连续登录以解锁 VIP 加速，并积极完成合作游戏任务。",
+    "sybilHeading": "安全与反女巫机制",
+    "sybilSafety": "TON Station 会追踪真实游戏行为，并要求绑定非托管 TON 钱包以过滤多号脚本。",
+    "faqHeading": "常见问题",
+    "faqs": [
+      {
+        "q": "TON Station 有哪些合作方？",
+        "a": "Sidus Heroes、SuperVerse DAO 与 TON Ventures。"
+      },
+      {
+        "q": "$SOON 代币有什么用途？",
+        "a": "用于 Launchpad 参与资格及游戏生态奖励。"
+      },
+      {
+        "q": "应绑定什么钱包？",
+        "a": "TON 网络的 Tonkeeper 或 MyTonWallet。"
+      }
+    ],
+    "ctaText": "启动 TON Station",
+    "englishVersionLabel": "英文版本"
+  },
+  {
+    "id": "ton-station",
+    "slug": "hi",
+    "lang": "hi",
+    "flag": "🇮🇳",
+    "homeLabel": "होम",
+    "hubLabel": "Telegram एयरड्रॉप",
+    "hubHref": "/hi/telegram-airdrops/",
+    "title": "TON Station एयरड्रॉप गाइड (2026): $SOON टोकन और GameFi | Airdroplyx",
+    "description": "Sidus Heroes और SuperVerse DAO के साथ बने Telegram गेम हब TON Station में हर 8 घंटे में $SOON टोकन कमाने की पूरी गाइड।",
+    "h1": "TON Station ($SOON) Telegram GameFi एयरड्रॉप गाइड",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "$SOON फार्मिंग और लॉन्चपैड",
+    "costLabel": "मुफ़्त ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 मिनट/दिन",
+    "overviewHeading": "TON Station क्या है?",
+    "overview": "TON Station, Sidus Heroes और SuperVerse DAO के सहयोग से बना Telegram Web3 गेमिंग हब और लॉन्चर है। इसमें खिलाड़ी हर 8 घंटे में $SOON टोकन क्लेम करते हैं और नए मिनी-गेम खेलते हैं।",
+    "tokenomicsHeading": "$SOON टोकनॉमिक्स",
+    "tokenomics": "$SOON टोकन का उपयोग लॉन्चपैड प्री-सेल टिकट, गेम टूर्नामेंट, रेवेन्यू शेयरिंग और DAO गवर्नेंस में होता है।",
+    "stepsHeading": "शामिल होने के चरण",
+    "steps": [
+      "आधिकारिक TON Station Telegram बॉट (t.me/tonstationgames_bot) खोलें।",
+      "इकट्ठा हुए $SOON टोकन पाने के लिए हर 8 घंटे में Claim पर टैप करें।",
+      "अतिरिक्त पॉइंट्स और बैज के लिए Games कैटलॉग के मिनी-गेम खेलें।",
+      "बूस्टर मल्टीप्लायर पाने के लिए Quests टैब के मिशन पूरे करें।",
+      "सेटिंग्स में अपना Tonkeeper या MyTonWallet कनेक्ट करें।"
+    ],
+    "strategyHeading": "$SOON कमाई बढ़ाने की रणनीति",
+    "strategy": "हर 8 घंटे में समय पर क्लेम करें, VIP बूस्टर के लिए डेली लॉगिन स्ट्रीक बनाए रखें और पार्टनर गेम क्वेस्ट पूरे करें।",
+    "sybilHeading": "सुरक्षा और एंटी-सिबिल नियम",
+    "sybilSafety": "TON Station असली गेमप्ले को ट्रैक करता है और बॉट्स को रोकने के लिए नॉन-कस्टोडियल TON वॉलेट कनेक्शन मांगता है।",
+    "faqHeading": "अक्सर पूछे जाने वाले प्रश्न",
+    "faqs": [
+      {
+        "q": "TON Station के पार्टनर कौन हैं?",
+        "a": "Sidus Heroes, SuperVerse DAO और TON Ventures।"
+      },
+      {
+        "q": "$SOON टोकन किस काम आता है?",
+        "a": "लॉन्चपैड एक्सेस और गेमिंग रिवॉर्ड्स के लिए।"
+      },
+      {
+        "q": "कौन-सा वॉलेट जोड़ें?",
+        "a": "TON नेटवर्क पर Tonkeeper या MyTonWallet।"
+      }
+    ],
+    "ctaText": "TON Station खोलें",
+    "englishVersionLabel": "अंग्रेज़ी संस्करण"
+  },
+  {
+    "id": "ton-station",
+    "slug": "it",
+    "lang": "it",
+    "flag": "🇮🇹",
+    "homeLabel": "Home",
+    "hubLabel": "Airdrop Telegram",
+    "hubHref": "/it/airdrop-telegram/",
+    "title": "Guida Airdrop TON Station (2026): Token $SOON & GameFi | Airdroplyx",
+    "description": "Come fare farming di $SOON ogni 8 ore su TON Station, il launcher di giochi Web3 su Telegram con Sidus Heroes e SuperVerse DAO.",
+    "h1": "Guida Airdrop Telegram TON Station ($SOON) & GameFi",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Farming $SOON & Launchpad",
+    "costLabel": "Gratis ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Giorno",
+    "overviewHeading": "Cos’è TON Station?",
+    "overview": "TON Station è un hub e launcher di giochi Web3 su Telegram sviluppato con Sidus Heroes e SuperVerse DAO. I giocatori raccolgono $SOON ogni 8 ore e provano mini-giochi.",
+    "tokenomicsHeading": "Tokenomics di $SOON",
+    "tokenomics": "Il token $SOON offre biglietti di prevendita launchpad, tornei, condivisione dei ricavi e governance DAO.",
+    "stepsHeading": "Guida passo dopo passo",
+    "steps": [
+      "Apri il bot ufficiale TON Station su Telegram (t.me/tonstationgames_bot).",
+      "Tocca Claim ogni 8 ore per raccogliere i token $SOON accumulati.",
+      "Gioca ai mini-giochi nel catalogo Games per ottenere punti bonus e badge.",
+      "Completa le missioni nella scheda Quests per sbloccare moltiplicatori.",
+      "Collega il wallet Tonkeeper o MyTonWallet nelle impostazioni."
+    ],
+    "strategyHeading": "Strategia per massimizzare $SOON",
+    "strategy": "Riscatta ogni 8 ore, mantieni la serie di accessi giornalieri per i booster VIP e completa le quest dei giochi partner.",
+    "sybilHeading": "Sicurezza e Anti-Sybil",
+    "sybilSafety": "TON Station monitora il gameplay reale e richiede un wallet TON non-custodial per bloccare i bot.",
+    "faqHeading": "Domande Frequenti",
+    "faqs": [
+      {
+        "q": "Chi supporta TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO e TON Ventures."
+      },
+      {
+        "q": "A cosa serve $SOON?",
+        "a": "Accesso al launchpad e ricompense di gioco."
+      },
+      {
+        "q": "Quale wallet collegare?",
+        "a": "Tonkeeper o MyTonWallet su rete TON."
+      }
+    ],
+    "ctaText": "Apri TON Station",
+    "englishVersionLabel": "Versione inglese"
+  },
+  {
+    "id": "ton-station",
+    "slug": "pl",
+    "lang": "pl",
+    "flag": "🇵🇱",
+    "homeLabel": "Strona główna",
+    "hubLabel": "Airdropy Telegram",
+    "hubHref": "/pl/airdrop-telegram/",
+    "title": "Poradnik Airdrop TON Station (2026): Token $SOON i GameFi | Airdroplyx",
+    "description": "Jak zbierać tokeny $SOON co 8 godzin w centrum gier Web3 TON Station na Telegramie we współpracy z Sidus Heroes i SuperVerse DAO.",
+    "h1": "Poradnik Airdrop Telegram TON Station ($SOON) i GameFi",
+    "badge": "Telegram • GameFi • Sidus Heroes",
+    "rewardLabel": "Farming $SOON i Launchpad",
+    "costLabel": "Darmowy ($0)",
+    "snapshotLabel": "Q4 2026",
+    "timeLabel": "5 Min/Dzień",
+    "overviewHeading": "Czym jest TON Station?",
+    "overview": "TON Station to platforma gier Web3 i launcher wewnątrz Telegrama stworzony we współpracy z Sidus Heroes i SuperVerse DAO. Gracze zbierają tokeny $SOON co 8 godzin.",
+    "tokenomicsHeading": "Tokenomia $SOON",
+    "tokenomics": "Token $SOON zapewnia dostęp do przedsprzedaży launchpadu, turniejów, podziału przychodów z gier oraz głosowań DAO.",
+    "stepsHeading": "Instrukcja krok po kroku",
+    "steps": [
+      "Otwórz oficjalnego bota TON Station na Telegramie (t.me/tonstationgames_bot).",
+      "Naciskaj Claim co 8 godzin, aby odbierać zgromadzone tokeny $SOON.",
+      "Testuj mini-gry w katalogu Games, zdobywając dodatkowe punkty i odznaki.",
+      "Wykonuj zadania w zakładce Quests, aby zwiększyć mnożniki.",
+      "Podłącz portfel Tonkeeper lub MyTonWallet w ustawieniach."
+    ],
+    "strategyHeading": "Strategia maksymalizacji $SOON",
+    "strategy": "Odbieraj tokeny co 8 godzin, utrzymuj serię codziennych logowań dla boosterów VIP i wykonuj zadania gier partnerskich.",
+    "sybilHeading": "Bezpieczeństwo i Anti-Sybil",
+    "sybilSafety": "TON Station śledzi realną aktywność w grach i wymaga portfela TON w celu eliminacji botów.",
+    "faqHeading": "Najczęstsze Pytania",
+    "faqs": [
+      {
+        "q": "Kto wspiera TON Station?",
+        "a": "Sidus Heroes, SuperVerse DAO oraz TON Ventures."
+      },
+      {
+        "q": "Do czego służy token $SOON?",
+        "a": "Dostęp do launchpadu oraz nagród w grach."
+      },
+      {
+        "q": "Jaki portfel podłączyć?",
+        "a": "Tonkeeper lub MyTonWallet w sieci TON."
+      }
+    ],
+    "ctaText": "Uruchom TON Station",
+    "englishVersionLabel": "Wersja angielska"
   }
 ];
-
